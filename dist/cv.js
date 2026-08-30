@@ -243,34 +243,28 @@
             title: "Selected Research Projects",
             items: [
               {
-                name: "Probatio",
-                tag: "Epistemic Accumulation &middot; Verifier-Grounded LLM Research",
-                time: "Active",
-                body: "Designed a controlled instrument for measuring the <strong>organization&ndash;generation boundary</strong>: one fixed open-weight model works alone or inside a deterministic research organization under matched evidence and resource budgets. Lean&nbsp;4 provides cold kernel checks; sealed targets, retained trajectories, failed attempts, and narrow claim levels keep correctness distinct from novelty or informal fidelity."
-              },
-              {
-                name: "Mensura",
-                tag: "Error-Controlled Comparative Measurement",
-                time: "Active",
-                body: "Developing claim-aware comparative measurement through two coupled layers: adaptive evidence acquisition and inversion from completed comparison experiments to task quality or latent structure. Mensura seeks only supportable outputs &mdash; pair relations, partial orders, rank sets, identification regions, decisions, or abstention &mdash; while retaining the complete comparison history."
+                name: "Proximity Evidence Atlas",
+                tag: "Unsupervised Structure Recovery &middot; Proximity Evidence",
+                time: "Active &middot; Private",
+                body: "Developing an evidence atlas for proximity-based structure discovery without a preset number of groups or one forced partition. The system preserves competing local structures and permits non-decision when the evidence does not support a unique answer. Unpublished manuscript and implementation remain private during active development."
               },
               {
                 name: "Measure of Tolerance (MoT)",
                 tag: "Data-Certified Locality",
-                time: "Active",
+                time: "Active &middot; Private",
                 body: "Developing simultaneous, anytime-valid homogeneity certificates over points and regions, then testing whether downstream decisions can inherit explicit loss bounds and fallback. One bounded application showed safe work avoidance under its fixed contract; another route was rejected when a simpler substitute sufficed. Neither result implies operational time or resource savings."
               },
               {
-                name: "Psi",
-                tag: "Exploratory Clustering &middot; with Prof. Yong Zeng",
-                time: "Active",
-                body: "Developing proximity-based structure discovery without a preset number of groups. Manuscript in preparation."
+                name: "Probatio",
+                tag: "Epistemic Accumulation &middot; Verifier-Grounded LLM Research",
+                time: "Qualification &middot; Private",
+                body: "Designed a controlled instrument for measuring the <strong>organization&ndash;generation boundary</strong>: one fixed open-weight model works alone or inside a deterministic research organization under matched evidence and resource budgets. Lean&nbsp;4 provides cold kernel checks; sealed targets, retained trajectories, failed attempts, and narrow claim levels keep correctness distinct from novelty or informal fidelity. No performance lift is claimed yet."
               },
               {
-                name: "Proximity Atlas",
-                tag: "Proximity Evidence",
-                time: "Active",
-                body: "Developing an atlas of proximity evidence rather than one accepted clustering; non-decision remains allowed. Manuscript in preparation."
+                name: "Mensura",
+                tag: "Error-Controlled Comparative Measurement",
+                time: "Active &middot; Private",
+                body: "Developing claim-aware comparative measurement through two coupled layers: adaptive evidence acquisition and inversion from completed comparison experiments to task quality or latent structure. Mensura seeks only supportable outputs &mdash; pair relations, partial orders, rank sets, identification regions, decisions, or abstention &mdash; while retaining the complete comparison history."
               }
             ]
           },
@@ -321,7 +315,7 @@
                 body: "Built an executable backbone for chambered, traceable reasoning: typed contexts and roles, adversarial debate, experiment receipts, governed synthesis, and explicit closure conditions. A Rust kernel, embedded state, schemas, and conformance tooling keep generated reasoning distinct from authoritative state."
               },
               {
-                name: "Noesis",
+                name: "CONCIOUS",
                 tag: "Knowledge-Grounded Flight Autonomy",
                 time: "Active research",
                 body: "Built a public-knowledge-to-autonomy research stack connecting page-cited POH/FAA constraints and simulator affordances to formal monitors, scripted controllers, learned residuals, and cross-FDM evaluation. Negative transfer tests determine where learning earns a role; all current evidence is simulator research, not certification or operational flight material."
@@ -334,7 +328,7 @@
               },
               {
                 name: "SDPS Society &amp; Conference Platform",
-                tag: "IT Director &middot; Production Engineering",
+                tag: "Volunteer IT Director",
                 time: "2025&ndash;Present",
                 body: "Built and operate the Society and SDPS 2026 platform across submissions, peer review, workshop portals, registration, payments, receipts, administration, people and heritage content, and recovered publication archives using Astro, Bun, and Cloudflare Workers/D1/R2."
               },
@@ -422,11 +416,11 @@
               },
               {
                 name: "First Place, Doctoral Symposium",
-                tag: "SDPS 2026 &middot; Psi",
+                tag: "SDPS 2026",
                 time: "2026"
               },
               {
-                name: "IT Director",
+                name: "Volunteer IT Director",
                 tag: "Society of Design and Process Science (SDPS)",
                 time: "Present",
                 body: 'Built and operate the SDPS platform (<a href="https://sdpsnet.org">sdpsnet.org</a>).'
@@ -509,34 +503,28 @@
             title: "Projets de recherche choisis",
             items: [
               {
-                name: "Probatio",
-                tag: "Accumulation &eacute;pist&eacute;mique &middot; Recherche LLM v&eacute;rifi&eacute;e",
-                time: "Actif",
-                body: "Conception d&rsquo;un instrument contr&ocirc;l&eacute; pour mesurer la <strong>fronti&egrave;re entre organisation et g&eacute;n&eacute;ration</strong>&nbsp;: un m&ecirc;me mod&egrave;le ouvert fixe travaille seul ou dans une organisation de recherche d&eacute;terministe, &agrave; preuves et budgets appari&eacute;s. Les v&eacute;rifications &agrave; froid de Lean&nbsp;4, les cibles scell&eacute;es, les trajectoires conserv&eacute;es et les niveaux d&rsquo;affirmation distinguent correction formelle, nouveaut&eacute; et fid&eacute;lit&eacute; informelle."
-              },
-              {
-                name: "Mensura",
-                tag: "Mesure comparative &agrave; erreur contr&ocirc;l&eacute;e",
-                time: "Actif",
-                body: "D&eacute;veloppement d&rsquo;une mesure comparative attentive aux affirmations par deux couches coupl&eacute;es&nbsp;: acquisition adaptative des preuves et inversion de l&rsquo;exp&eacute;rience vers la qualit&eacute; des t&acirc;ches ou la structure latente. Mensura ne vise que des sorties soutenables &mdash; relations, ordres partiels, ensembles de rangs, r&eacute;gions d&rsquo;identification, d&eacute;cisions ou abstention &mdash; en conservant l&rsquo;historique complet."
+                name: "Proximity Evidence Atlas",
+                tag: "D&eacute;couverte non supervis&eacute;e de structure &middot; Preuves de proximit&eacute;",
+                time: "Actif &middot; Priv&eacute;",
+                body: "D&eacute;veloppement d&rsquo;un atlas de preuves pour d&eacute;couvrir une structure de proximit&eacute; sans fixer le nombre de groupes ni imposer une partition unique. Le syst&egrave;me conserve les structures locales concurrentes et permet la non-d&eacute;cision lorsque les preuves ne d&eacute;signent pas une r&eacute;ponse unique. Manuscrit et impl&eacute;mentation non publi&eacute;s pendant le d&eacute;veloppement."
               },
               {
                 name: "Mesure de tol&eacute;rance (MoT)",
                 tag: "Localit&eacute; certifi&eacute;e par les donn&eacute;es",
-                time: "Actif",
+                time: "Actif &middot; Priv&eacute;",
                 body: "D&eacute;veloppement de certificats simultan&eacute;s et valides &agrave; tout instant d&rsquo;homog&eacute;n&eacute;it&eacute; sur les points et r&eacute;gions, puis test de d&eacute;cisions h&eacute;ritant d&rsquo;une borne de perte et d&rsquo;un repli explicites. Une application born&eacute;e a permis d&rsquo;&eacute;viter du travail sous contrat fixe; une autre piste a &eacute;t&eacute; rejet&eacute;e lorsqu&rsquo;un substitut plus simple suffisait."
               },
               {
-                name: "Psi",
-                tag: "Regroupement exploratoire &middot; avec le Pr Yong Zeng",
-                time: "Actif",
-                body: "D&eacute;veloppement d&rsquo;une d&eacute;couverte de structure fond&eacute;e sur la proximit&eacute;, sans nombre de groupes fix&eacute;. Manuscrit en pr&eacute;paration."
+                name: "Probatio",
+                tag: "Accumulation &eacute;pist&eacute;mique &middot; Recherche LLM v&eacute;rifi&eacute;e",
+                time: "Qualification &middot; Priv&eacute;",
+                body: "Conception d&rsquo;un instrument contr&ocirc;l&eacute; pour mesurer la <strong>fronti&egrave;re entre organisation et g&eacute;n&eacute;ration</strong>&nbsp;: un m&ecirc;me mod&egrave;le ouvert fixe travaille seul ou dans une organisation de recherche d&eacute;terministe, &agrave; preuves et budgets appari&eacute;s. Les v&eacute;rifications &agrave; froid de Lean&nbsp;4, les cibles scell&eacute;es, les trajectoires conserv&eacute;es et les niveaux d&rsquo;affirmation distinguent correction formelle, nouveaut&eacute; et fid&eacute;lit&eacute; informelle. Aucun gain de performance n&rsquo;est encore revendiqu&eacute;."
               },
               {
-                name: "Proximity Atlas",
-                tag: "Preuve de proximit&eacute;",
-                time: "Actif",
-                body: "D&eacute;veloppement d&rsquo;un atlas de preuve de proximit&eacute; plut&ocirc;t qu&rsquo;un seul regroupement accept&eacute;&nbsp;; la non-d&eacute;cision reste possible. Manuscrit en pr&eacute;paration."
+                name: "Mensura",
+                tag: "Mesure comparative &agrave; erreur contr&ocirc;l&eacute;e",
+                time: "Actif &middot; Priv&eacute;",
+                body: "D&eacute;veloppement d&rsquo;une mesure comparative attentive aux affirmations par deux couches coupl&eacute;es&nbsp;: acquisition adaptative des preuves et inversion de l&rsquo;exp&eacute;rience vers la qualit&eacute; des t&acirc;ches ou la structure latente. Mensura ne vise que des sorties soutenables &mdash; relations, ordres partiels, ensembles de rangs, r&eacute;gions d&rsquo;identification, d&eacute;cisions ou abstention &mdash; en conservant l&rsquo;historique complet."
               }
             ]
           },
@@ -587,7 +575,7 @@
                 body: "Construction d&rsquo;une ossature ex&eacute;cutable pour un raisonnement tra&ccedil;able en chambres&nbsp;: contextes et r&ocirc;les typ&eacute;s, d&eacute;bat contradictoire, re&ccedil;us exp&eacute;rimentaux, synth&egrave;se gouvern&eacute;e et conditions explicites de cl&ocirc;ture. Un noyau Rust, un &eacute;tat embarqu&eacute;, des sch&eacute;mas et des tests de conformit&eacute; s&eacute;parent le raisonnement g&eacute;n&eacute;r&eacute; de l&rsquo;&eacute;tat faisant autorit&eacute;."
               },
               {
-                name: "Noesis",
+                name: "CONCIOUS",
                 tag: "Autonomie a&eacute;rienne fond&eacute;e sur les connaissances",
                 time: "Recherche active",
                 body: "Construction d&rsquo;une cha&icirc;ne de recherche reliant des contraintes POH/FAA cit&eacute;es et les affordances du simulateur &agrave; des moniteurs formels, des contr&ocirc;leurs script&eacute;s, des r&eacute;siduels appris et une &eacute;valuation entre mod&egrave;les de vol. Les tests de transfert n&eacute;gatifs d&eacute;terminent o&ugrave; l&rsquo;apprentissage m&eacute;rite sa place; les r&eacute;sultats actuels rel&egrave;vent de la simulation, non de la certification."
@@ -600,7 +588,7 @@
               },
               {
                 name: "Plateforme de la soci&eacute;t&eacute; et du congr&egrave;s SDPS",
-                tag: "Directeur TI &middot; Ing&eacute;nierie de production",
+                tag: "Directeur TI b&eacute;n&eacute;vole",
                 time: "2025&ndash;auj.",
                 body: "Construction et exploitation de la plateforme de la soci&eacute;t&eacute; et de SDPS 2026&nbsp;: soumissions, &eacute;valuation par les pairs, ateliers, inscriptions, paiements, re&ccedil;us, administration, patrimoine et archives de publications r&eacute;cup&eacute;r&eacute;es avec Astro, Bun et Cloudflare Workers/D1/R2."
               },
@@ -688,11 +676,11 @@
               },
               {
                 name: "Premier prix, symposium doctoral",
-                tag: "SDPS 2026 &middot; Psi",
+                tag: "SDPS 2026",
                 time: "2026"
               },
               {
-                name: "Directeur TI",
+                name: "Directeur TI b&eacute;n&eacute;vole",
                 tag: "Society for Design and Process Science (SDPS)",
                 time: "Aujourd&rsquo;hui",
                 body: 'Conception et exploitation de la plateforme SDPS (<a href="https://sdpsnet.org">sdpsnet.org</a>).'

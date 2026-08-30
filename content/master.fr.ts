@@ -57,34 +57,28 @@ const fr: CVDocument = {
           title: "Projets de recherche choisis",
           items: [
             {
-              name: "Probatio",
-              tag: "Accumulation &eacute;pist&eacute;mique &middot; Recherche LLM v&eacute;rifi&eacute;e",
-              time: "Actif",
-              body: "Conception d&rsquo;un instrument contr&ocirc;l&eacute; pour mesurer la <strong>fronti&egrave;re entre organisation et g&eacute;n&eacute;ration</strong>&nbsp;: un m&ecirc;me mod&egrave;le ouvert fixe travaille seul ou dans une organisation de recherche d&eacute;terministe, &agrave; preuves et budgets appari&eacute;s. Les v&eacute;rifications &agrave; froid de Lean&nbsp;4, les cibles scell&eacute;es, les trajectoires conserv&eacute;es et les niveaux d&rsquo;affirmation distinguent correction formelle, nouveaut&eacute; et fid&eacute;lit&eacute; informelle."
-            },
-            {
-              name: "Mensura",
-              tag: "Mesure comparative &agrave; erreur contr&ocirc;l&eacute;e",
-              time: "Actif",
-              body: "D&eacute;veloppement d&rsquo;une mesure comparative attentive aux affirmations par deux couches coupl&eacute;es&nbsp;: acquisition adaptative des preuves et inversion de l&rsquo;exp&eacute;rience vers la qualit&eacute; des t&acirc;ches ou la structure latente. Mensura ne vise que des sorties soutenables &mdash; relations, ordres partiels, ensembles de rangs, r&eacute;gions d&rsquo;identification, d&eacute;cisions ou abstention &mdash; en conservant l&rsquo;historique complet."
+              name: "Proximity Evidence Atlas",
+              tag: "D&eacute;couverte non supervis&eacute;e de structure &middot; Preuves de proximit&eacute;",
+              time: "Actif &middot; Priv&eacute;",
+              body: "D&eacute;veloppement d&rsquo;un atlas de preuves pour d&eacute;couvrir une structure de proximit&eacute; sans fixer le nombre de groupes ni imposer une partition unique. Le syst&egrave;me conserve les structures locales concurrentes et permet la non-d&eacute;cision lorsque les preuves ne d&eacute;signent pas une r&eacute;ponse unique. Manuscrit et impl&eacute;mentation non publi&eacute;s pendant le d&eacute;veloppement."
             },
             {
               name: "Mesure de tol&eacute;rance (MoT)",
               tag: "Localit&eacute; certifi&eacute;e par les donn&eacute;es",
-              time: "Actif",
+              time: "Actif &middot; Priv&eacute;",
               body: "D&eacute;veloppement de certificats simultan&eacute;s et valides &agrave; tout instant d&rsquo;homog&eacute;n&eacute;it&eacute; sur les points et r&eacute;gions, puis test de d&eacute;cisions h&eacute;ritant d&rsquo;une borne de perte et d&rsquo;un repli explicites. Une application born&eacute;e a permis d&rsquo;&eacute;viter du travail sous contrat fixe; une autre piste a &eacute;t&eacute; rejet&eacute;e lorsqu&rsquo;un substitut plus simple suffisait."
             },
             {
-              name: "Psi",
-              tag: "Regroupement exploratoire &middot; avec le Pr Yong Zeng",
-              time: "Actif",
-              body: "D&eacute;veloppement d&rsquo;une d&eacute;couverte de structure fond&eacute;e sur la proximit&eacute;, sans nombre de groupes fix&eacute;. Manuscrit en pr&eacute;paration."
+              name: "Probatio",
+              tag: "Accumulation &eacute;pist&eacute;mique &middot; Recherche LLM v&eacute;rifi&eacute;e",
+              time: "Qualification &middot; Priv&eacute;",
+              body: "Conception d&rsquo;un instrument contr&ocirc;l&eacute; pour mesurer la <strong>fronti&egrave;re entre organisation et g&eacute;n&eacute;ration</strong>&nbsp;: un m&ecirc;me mod&egrave;le ouvert fixe travaille seul ou dans une organisation de recherche d&eacute;terministe, &agrave; preuves et budgets appari&eacute;s. Les v&eacute;rifications &agrave; froid de Lean&nbsp;4, les cibles scell&eacute;es, les trajectoires conserv&eacute;es et les niveaux d&rsquo;affirmation distinguent correction formelle, nouveaut&eacute; et fid&eacute;lit&eacute; informelle. Aucun gain de performance n&rsquo;est encore revendiqu&eacute;."
             },
             {
-              name: "Proximity Atlas",
-              tag: "Preuve de proximit&eacute;",
-              time: "Actif",
-              body: "D&eacute;veloppement d&rsquo;un atlas de preuve de proximit&eacute; plut&ocirc;t qu&rsquo;un seul regroupement accept&eacute;&nbsp;; la non-d&eacute;cision reste possible. Manuscrit en pr&eacute;paration."
+              name: "Mensura",
+              tag: "Mesure comparative &agrave; erreur contr&ocirc;l&eacute;e",
+              time: "Actif &middot; Priv&eacute;",
+              body: "D&eacute;veloppement d&rsquo;une mesure comparative attentive aux affirmations par deux couches coupl&eacute;es&nbsp;: acquisition adaptative des preuves et inversion de l&rsquo;exp&eacute;rience vers la qualit&eacute; des t&acirc;ches ou la structure latente. Mensura ne vise que des sorties soutenables &mdash; relations, ordres partiels, ensembles de rangs, r&eacute;gions d&rsquo;identification, d&eacute;cisions ou abstention &mdash; en conservant l&rsquo;historique complet."
             }
           ]
         },
@@ -137,7 +131,7 @@ const fr: CVDocument = {
               body: "Construction d&rsquo;une ossature ex&eacute;cutable pour un raisonnement tra&ccedil;able en chambres&nbsp;: contextes et r&ocirc;les typ&eacute;s, d&eacute;bat contradictoire, re&ccedil;us exp&eacute;rimentaux, synth&egrave;se gouvern&eacute;e et conditions explicites de cl&ocirc;ture. Un noyau Rust, un &eacute;tat embarqu&eacute;, des sch&eacute;mas et des tests de conformit&eacute; s&eacute;parent le raisonnement g&eacute;n&eacute;r&eacute; de l&rsquo;&eacute;tat faisant autorit&eacute;."
             },
             {
-              name: "Noesis",
+              name: "CONCIOUS",
               tag: "Autonomie a&eacute;rienne fond&eacute;e sur les connaissances",
               time: "Recherche active",
               body: "Construction d&rsquo;une cha&icirc;ne de recherche reliant des contraintes POH/FAA cit&eacute;es et les affordances du simulateur &agrave; des moniteurs formels, des contr&ocirc;leurs script&eacute;s, des r&eacute;siduels appris et une &eacute;valuation entre mod&egrave;les de vol. Les tests de transfert n&eacute;gatifs d&eacute;terminent o&ugrave; l&rsquo;apprentissage m&eacute;rite sa place; les r&eacute;sultats actuels rel&egrave;vent de la simulation, non de la certification."
@@ -150,7 +144,7 @@ const fr: CVDocument = {
             },
             {
               name: "Plateforme de la soci&eacute;t&eacute; et du congr&egrave;s SDPS",
-              tag: "Directeur TI &middot; Ing&eacute;nierie de production",
+              tag: "Directeur TI b&eacute;n&eacute;vole",
               time: "2025&ndash;auj.",
               body: "Construction et exploitation de la plateforme de la soci&eacute;t&eacute; et de SDPS 2026&nbsp;: soumissions, &eacute;valuation par les pairs, ateliers, inscriptions, paiements, re&ccedil;us, administration, patrimoine et archives de publications r&eacute;cup&eacute;r&eacute;es avec Astro, Bun et Cloudflare Workers/D1/R2."
             },
@@ -240,11 +234,11 @@ const fr: CVDocument = {
             },
             {
               name: "Premier prix, symposium doctoral",
-              tag: "SDPS 2026 &middot; Psi",
+              tag: "SDPS 2026",
               time: "2026"
             },
             {
-              name: "Directeur TI",
+              name: "Directeur TI b&eacute;n&eacute;vole",
               tag: "Society for Design and Process Science (SDPS)",
               time: "Aujourd&rsquo;hui",
               body: "Conception et exploitation de la plateforme SDPS (<a href=\"https://sdpsnet.org\">sdpsnet.org</a>)."

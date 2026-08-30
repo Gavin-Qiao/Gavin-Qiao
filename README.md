@@ -1,7 +1,4 @@
-<!--
-  GitHub profile README for Gavin-Qiao (Mohan Qiao).
-  French edition: README.fr.md
--->
+<!-- GitHub profile for Gavin-Qiao (Mohan Qiao). French: README.fr.md -->
 
 <div align="center">
   <img
@@ -12,9 +9,12 @@
 
 ### Machine learning researcher & research engineer
 
-**Auditable AI · statistical measurement · agent infrastructure · production systems**
+**Unsupervised learning · statistical measurement · auditable AI systems**
 
-I turn uncertain ideas into testable research and software that has to hold up in use.
+I study how uncertain evidence can support defensible structure, measurement, and machine-assisted decisions.
+
+PhD student in Information & Systems Engineering at Concordia University.<br>
+Mathematics and computer science background · Montréal · bilingual EN / FR.
 
 [**EN**](./README.md) · [**FR**](./README.fr.md)
 
@@ -26,86 +26,62 @@ I turn uncertain ideas into testable research and software that has to hold up i
 
 </div>
 
-> **2026 distinctions** · **First Place**, SDPS Doctoral Symposium — Psi · **Outstanding Service Award**, SDPS — outstanding contributions in IT support
+> **2026 distinctions** · **First Place**, SDPS Doctoral Symposium · **Outstanding Service Award**, SDPS — outstanding contributions in IT support
 
-## Systems I ship
+## Current research
 
-I work across research tooling, model infrastructure, computer vision, and production web systems. The strongest public evidence is below; current research code stays private until its manuscripts are ready.
+My current work studies how uncertain computational evidence can support useful conclusions without silently turning uncertainty into certainty. These projects are unpublished; their manuscripts and repositories remain private during active development. The descriptions below state the question and present status, not a completed result.
 
-### 01 / [Organon](https://github.com/Gavin-Qiao/organon) — research memory that knows what it can defend
+| Programme | Research direction | Present status |
+| --- | --- | --- |
+| **Proximity Evidence Atlas** | Recover and represent structure from proximity evidence without fixing the number of groups or forcing one premature partition | Active manuscript and implementation; **First Place, SDPS 2026 Doctoral Symposium** |
+| **Measure of Tolerance (MoT)** | Certify when local statistical similarity is sufficient for a declared downstream action and loss, with explicit fallback | Core theory under development; bounded applications tested; application frontier remains open |
+| **Probatio** | Test whether organized, evidence-preserving agent workflows improve what one fixed fallible model can justify under matched budgets | Experimental qualification in progress; **no performance lift claimed yet** |
+| **Mensura** | Turn sparse pairwise evidence into only the comparative claims it identifies, including partial orders, rank sets, and principled abstention | Active theoretical and computational development |
 
-**TypeScript · Bun · Markdown · TeX · Codex & Claude Code plugins**
+Additional applied research includes **CONCIOUS**, which connects public knowledge, formal monitors, and flight simulation, and **PISA Creative LLM**, which compares model and human judgments of creative-thinking responses.
 
-A released two-plugin research toolchain. **Promptus** keeps provenance-bearing knowledge, decisions, dead ends, and epistemic status across long agent sessions. **Editio** turns validated material into auditable draft, publication, and blind-review renders. The repository dogfoods its own knowledge system and tests the Claude Code and Codex adapters across macOS, Linux, and Windows.
+## Selected engineering & service
 
-[Read the architecture](https://github.com/Gavin-Qiao/organon#anatomy) · [Install the plugins](https://github.com/Gavin-Qiao/organon#install) · [See releases](https://github.com/Gavin-Qiao/organon/releases)
-
-### 02 / [vserve](https://github.com/Gavin-Qiao/vserve) — operate local LLM inference without babysitting it
-
-**Python · uv · vLLM · llama.cpp · CUDA · systemd**
-
-A public CLI for the full workstation inference lifecycle: model discovery and download, VRAM-aware tuning, vLLM or llama.cpp backend selection, tool-parser detection, saved profiles, health checks, benchmarking, runtime diagnosis, and safe service coordination. It grew from a convenience script into a tested operational layer for rapidly changing inference runtimes.
-
-[Browse the code](https://github.com/Gavin-Qiao/vserve) · [Read the command surface](https://github.com/Gavin-Qiao/vserve#commands) · [See releases](https://github.com/Gavin-Qiao/vserve/releases)
-
-### 03 / [SDPS](https://sdpsnet.org) — conference and society infrastructure in production
+### [SDPS](https://sdpsnet.org) — society and conference infrastructure in production
 
 **Astro · TypeScript · Bun · Cloudflare Workers / D1 / R2 · payments · transactional email**
 
-I designed, rebuilt, and operate the Society for Design and Process Science platform and its [SDPS 2026 conference system](https://2026.sdpsnet.org): submissions, peer review, registration, workshops, payments, receipts, administration, membership, people and heritage content, and recovered publication archives. The source remains private because it contains the operational system; the deployed product is public.
+I designed, rebuilt, and operate the Society for Design and Process Science platform and its [SDPS 2026 conference system](https://2026.sdpsnet.org): submissions, peer review, registration, workshops, payments, receipts, membership, administration, people and heritage content, and recovered publication archives. The deployed system is public; its operational source remains private.
 
 This work received the **2026 SDPS Outstanding Service Award** for outstanding contributions in IT support.
 
 [Society platform](https://sdpsnet.org) · [SDPS 2026](https://2026.sdpsnet.org)
 
-### 04 / [Expresso Calib](https://github.com/Gavin-Qiao/expresso-calib) — live multi-camera calibration for robots
+### [vserve](https://github.com/Gavin-Qiao/vserve) — local LLM inference operations
+
+**Python · uv · vLLM · llama.cpp · CUDA · systemd**
+
+A public CLI covering the workstation inference lifecycle: model discovery, VRAM-aware tuning, backend and tool-parser selection, reusable profiles, health checks, benchmarking, runtime diagnosis, and safe service coordination.
+
+[Browse the code](https://github.com/Gavin-Qiao/vserve) · [Read the command surface](https://github.com/Gavin-Qiao/vserve#commands) · [See releases](https://github.com/Gavin-Qiao/vserve/releases)
+
+### [Expresso Calib](https://github.com/Gavin-Qiao/expresso-calib) — live multi-camera calibration for robots
 
 **Python · FastAPI · OpenCV · WebSocket · Swift · browser UI**
 
-A local-network ChaRuCo calibration console that ingests multiple camera streams, maintains independent calibration accumulators, focuses the strongest live detection, reports resolution-aware RMS quality, and preserves accepted-frame evidence. It also generates the physical target for an iPad and ships a small native macOS camera bridge.
+A local-network ChaRuCo calibration console with independent camera accumulators, automatic focus arbitration, resolution-aware RMS quality, accepted-frame evidence, an iPad target generator, and a native macOS camera bridge.
 
 [Browse the code](https://github.com/Gavin-Qiao/expresso-calib) · [Inspect the trust model](https://github.com/Gavin-Qiao/expresso-calib#trust-model)
 
-```text
-public/
-├── organon/          TypeScript research-memory and paper toolchain
-├── vserve/           Python GPU-inference operations
-├── expresso-calib/   Python + Swift robot-camera calibration
-├── concordia-style/  React + Tailwind design-system foundations
-└── codebase-to-wiki/ agent skill for navigable code documentation
+## Public code
 
-production/
-└── sdps-2026/        Astro + Cloudflare conference platform
-```
+| Repository | What it demonstrates |
+| --- | --- |
+| [**vserve**](https://github.com/Gavin-Qiao/vserve) | Python systems engineering for fast-moving GPU inference runtimes |
+| [**Expresso Calib**](https://github.com/Gavin-Qiao/expresso-calib) | Computer vision, concurrency, audit artifacts, and a deliberately bounded trust model |
+| [**Concordia Style**](https://github.com/Gavin-Qiao/concordia-style) | Typed React and Tailwind design-system foundations |
 
-More public work: [Concordia Style](https://github.com/Gavin-Qiao/concordia-style) · [Codebase to Wiki](https://github.com/Gavin-Qiao/codebase-to-wiki) · [Obsidian Dollar Smith](https://github.com/Gavin-Qiao/obsidian-dollar-smith)
+Core working set: **Python · TypeScript · Lean 4 · statistical modelling · experiment design · ML systems · Cloudflare**.
 
-## Research in active development
+## CV as code
 
-Most of this work is unpublished, so its repositories are intentionally private. These summaries state the research question and present status without treating an unfinished result as established.
-
-| Programme | Research direction | Present status |
-| --- | --- | --- |
-| **Proximity Evidence Atlas (Psi)** | Recover and represent structure from proximity evidence without forcing one premature partition | Active manuscript and implementation; **First Place, SDPS 2026 Doctoral Symposium** |
-| **Mensura** | Turn sparse pairwise evidence into only those comparative claims the evidence actually identifies, with partial orders and principled abstention | Active theoretical and computational development |
-| **Probatio** | Test whether organized, evidence-preserving agent workflows improve what a fixed fallible model can justify under matched budgets | Experimental qualification in progress; no performance lift claimed yet |
-| **Measure of Tolerance (MoT)** | Certify when local statistical similarity is sufficient for a declared downstream action and loss | Core theory under development; application frontier open |
-
-I also work on **Noesis**, a public-knowledge-to-autonomy project spanning formal monitors and flight simulation, and **PISA Creative LLM**, which compares model and human judgments of creative-thinking responses.
-
-## How I program
-
-```text
-make uncertainty explicit
-preserve the evidence behind a claim
-make failure observable
-freeze what a result actually ran on
-automate the check before automating the assertion
-```
-
-My usual working set is **Python, TypeScript, Lean 4, Rust, SQL, Cloudflare, FastAPI, Astro, Bun, Docker, OpenCV, and CI/CD**. I am comfortable moving from mathematical specification to experiment harness, interface, deployment, and incident recovery.
-
-This profile repository is also software: a typed, bilingual **CV-as-code** renderer with one content model, three document variants, one print-grade stylesheet, and a CI check that refuses a stale browser bundle.
+This profile repository contains my bilingual CV as a typed publishing system: one content model, English and French editions, three document variants, one print-grade stylesheet, and CI that rejects a stale browser bundle.
 
 ```bash
 bun install
@@ -118,8 +94,8 @@ bun run dev
 
 - **PhD student**, Information & Systems Engineering, Concordia University — accelerated pathway, 4.30/4.30
 - **BSc**, Mathematics & Computer Science, McGill University
-- **Founder**, [Telotia](https://telotia.com) — evidence-aware AI systems, currently in pre-product R&D
-- **IT Director**, Society for Design and Process Science — [sdpsnet.org](https://sdpsnet.org)
+- **Co-founder**, [Telotia](https://telotia.com) — evidence-aware AI systems in pre-product R&D
+- **Volunteer IT Director**, Society for Design and Process Science — [sdpsnet.org](https://sdpsnet.org)
 - English and French fluent · Mandarin Chinese native
 
 > *It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.*<br>

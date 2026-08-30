@@ -1,7 +1,4 @@
-<!--
-  Profil GitHub de Gavin-Qiao (Mohan Qiao).
-  Édition anglaise affichée sur le profil : README.md
--->
+<!-- Profil GitHub de Gavin-Qiao (Mohan Qiao). English: README.md -->
 
 <div align="center">
   <img
@@ -12,9 +9,12 @@
 
 ### Chercheur en apprentissage automatique et ingénieur de recherche
 
-**IA auditable · mesure statistique · infrastructure agentique · systèmes en production**
+**Apprentissage non supervisé · mesure statistique · systèmes d’IA auditables**
 
-Je transforme des idées incertaines en recherche vérifiable et en logiciels qui doivent faire leurs preuves en usage réel.
+J’étudie comment des preuves incertaines peuvent soutenir des structures, des mesures et des décisions assistées par machine qui demeurent défendables.
+
+Doctorant en génie de l’information et des systèmes à l’Université Concordia.<br>
+Formation en mathématiques et informatique · Montréal · bilingue FR / EN.
 
 [**EN**](./README.md) · [**FR**](./README.fr.md)
 
@@ -26,86 +26,62 @@ Je transforme des idées incertaines en recherche vérifiable et en logiciels qu
 
 </div>
 
-> **Distinctions 2026** · **Premier prix**, symposium doctoral SDPS — Psi · **Outstanding Service Award**, SDPS — contributions exceptionnelles au soutien informatique
+> **Distinctions 2026** · **Premier prix**, symposium doctoral SDPS · **Outstanding Service Award**, SDPS — contributions exceptionnelles au soutien informatique
 
-## Systèmes que je livre
+## Recherche en cours
 
-Je travaille à la croisée des outils de recherche, de l’infrastructure pour modèles, de la vision artificielle et des plateformes web en production. Les meilleurs éléments de preuve publics sont présentés ci-dessous; le code de mes recherches en cours reste privé jusqu’à ce que les manuscrits soient prêts.
+Mes travaux étudient comment des preuves informatiques incertaines peuvent soutenir des conclusions utiles sans transformer silencieusement l’incertitude en certitude. Ces projets ne sont pas encore publiés; leurs manuscrits et dépôts demeurent privés pendant le développement. Les descriptions indiquent la question et l’état actuel, non un résultat achevé.
 
-### 01 / [Organon](https://github.com/Gavin-Qiao/organon) — une infrastructure de recherche qui distingue le vérifié du conjectural
+| Programme | Axe de recherche | État actuel |
+| --- | --- | --- |
+| **Proximity Evidence Atlas** | Retrouver et représenter une structure à partir de preuves de proximité sans fixer le nombre de groupes ni imposer prématurément une partition unique | Manuscrit et implémentation en cours; **premier prix, symposium doctoral SDPS 2026** |
+| **Mesure de tolérance (MoT)** | Certifier quand une similarité statistique locale suffit pour une action et une fonction de perte déclarées, avec solution de repli explicite | Théorie centrale en développement; applications bornées mises à l’essai; domaine d’application encore ouvert |
+| **Probatio** | Tester, à budget égal, si une organisation agentique qui conserve ses preuves améliore ce qu’un même modèle faillible peut justifier | Qualification expérimentale en cours; **aucun gain de performance encore revendiqué** |
+| **Mensura** | Tirer de comparaisons clairsemées uniquement les relations réellement identifiées, notamment des ordres partiels, ensembles de rangs et abstentions de principe | Développement théorique et informatique actif |
 
-**TypeScript · Bun · Markdown · TeX · extensions Codex et Claude Code**
+Mes travaux appliqués comprennent également **CONCIOUS**, qui relie connaissances publiques, moniteurs formels et simulation de vol, ainsi que **PISA Creative LLM**, qui compare les jugements de modèles et d’évaluateurs humains sur des réponses de pensée créative.
 
-Une chaîne de recherche publiée sous forme de deux extensions. **Promptus** conserve les connaissances avec leur provenance, les décisions, les impasses et leur statut épistémique au fil de longues sessions agentiques. **Editio** transforme le contenu validé en versions auditable, publiable et anonymisée d’un article. Le dépôt utilise son propre système de connaissances et teste ses adaptateurs Claude Code et Codex sous macOS, Linux et Windows.
+## Ingénierie et engagement choisis
 
-[Lire l’architecture](https://github.com/Gavin-Qiao/organon#anatomy) · [Installer les extensions](https://github.com/Gavin-Qiao/organon#install) · [Voir les versions](https://github.com/Gavin-Qiao/organon/releases)
-
-### 02 / [vserve](https://github.com/Gavin-Qiao/vserve) — exploiter l’inférence LLM locale sans surveillance constante
-
-**Python · uv · vLLM · llama.cpp · CUDA · systemd**
-
-Une interface en ligne de commande publique qui couvre tout le cycle d’exploitation d’un poste d’inférence : découverte et téléchargement des modèles, réglage selon la VRAM, sélection de vLLM ou llama.cpp, détection des analyseurs d’appels d’outils, profils réutilisables, contrôles d’état, bancs d’essai, diagnostic de l’environnement et coordination sûre des services.
-
-[Parcourir le code](https://github.com/Gavin-Qiao/vserve) · [Consulter les commandes](https://github.com/Gavin-Qiao/vserve#commands) · [Voir les versions](https://github.com/Gavin-Qiao/vserve/releases)
-
-### 03 / [SDPS](https://sdpsnet.org) — infrastructure de congrès et de société savante en production
+### [SDPS](https://sdpsnet.org) — infrastructure de société savante et de congrès en production
 
 **Astro · TypeScript · Bun · Cloudflare Workers / D1 / R2 · paiements · courriel transactionnel**
 
-J’ai conçu, reconstruit et j’exploite la plateforme de la Society for Design and Process Science et son [système de congrès SDPS 2026](https://2026.sdpsnet.org) : soumissions, évaluation par les pairs, inscriptions, ateliers, paiements, reçus, administration, adhésion, contenu historique et archives de publications récupérées. Le code source demeure privé puisqu’il s’agit du système d’exploitation actif; le produit déployé est public.
+J’ai conçu, reconstruit et j’exploite la plateforme de la Society for Design and Process Science et son [système de congrès SDPS 2026](https://2026.sdpsnet.org) : soumissions, évaluation par les pairs, inscriptions, ateliers, paiements, reçus, adhésion, administration, contenu historique et archives de publications récupérées. Le système déployé est public; son code opérationnel demeure privé.
 
 Ce travail a reçu le **Outstanding Service Award 2026 de la SDPS** pour des contributions exceptionnelles au soutien informatique.
 
 [Plateforme de la société](https://sdpsnet.org) · [SDPS 2026](https://2026.sdpsnet.org)
 
-### 04 / [Expresso Calib](https://github.com/Gavin-Qiao/expresso-calib) — étalonnage multicanal en direct pour la robotique
+### [vserve](https://github.com/Gavin-Qiao/vserve) — exploitation locale de l’inférence LLM
+
+**Python · uv · vLLM · llama.cpp · CUDA · systemd**
+
+Une interface publique en ligne de commande couvrant tout le cycle d’un poste d’inférence : découverte des modèles, réglage selon la VRAM, sélection du moteur et des analyseurs d’outils, profils réutilisables, contrôles d’état, bancs d’essai, diagnostic et coordination sûre des services.
+
+[Parcourir le code](https://github.com/Gavin-Qiao/vserve) · [Consulter les commandes](https://github.com/Gavin-Qiao/vserve#commands) · [Voir les versions](https://github.com/Gavin-Qiao/vserve/releases)
+
+### [Expresso Calib](https://github.com/Gavin-Qiao/expresso-calib) — étalonnage multicanal en direct pour la robotique
 
 **Python · FastAPI · OpenCV · WebSocket · Swift · interface web**
 
-Une console locale d’étalonnage intrinsèque ChaRuCo qui reçoit plusieurs flux vidéo, maintient un accumulateur indépendant par caméra, affiche automatiquement la meilleure détection, mesure la qualité RMS selon la résolution et conserve les images acceptées comme éléments de preuve. Elle génère également une cible physique pour iPad et comprend une petite passerelle caméra native pour macOS.
+Une console locale d’étalonnage ChaRuCo avec accumulateurs indépendants, sélection automatique de la meilleure caméra, mesure RMS adaptée à la résolution, conservation des images acceptées, génération d’une cible pour iPad et passerelle caméra native pour macOS.
 
 [Parcourir le code](https://github.com/Gavin-Qiao/expresso-calib) · [Consulter le modèle de confiance](https://github.com/Gavin-Qiao/expresso-calib#trust-model)
 
-```text
-public/
-├── organon/          mémoire de recherche et rédaction en TypeScript
-├── vserve/           exploitation d’inférence GPU en Python
-├── expresso-calib/   étalonnage robotique en Python et Swift
-├── concordia-style/  fondations d’un système de design React + Tailwind
-└── codebase-to-wiki/ documentation navigable de code par agent
+## Code public
 
-production/
-└── sdps-2026/        plateforme de congrès Astro + Cloudflare
-```
+| Dépôt | Ce qu’il démontre |
+| --- | --- |
+| [**vserve**](https://github.com/Gavin-Qiao/vserve) | Génie logiciel Python pour des environnements d’inférence GPU en évolution rapide |
+| [**Expresso Calib**](https://github.com/Gavin-Qiao/expresso-calib) | Vision artificielle, concurrence, artefacts d’audit et modèle de confiance délibérément borné |
+| [**Concordia Style**](https://github.com/Gavin-Qiao/concordia-style) | Fondations typées d’un système de design React et Tailwind |
 
-Autres projets publics : [Concordia Style](https://github.com/Gavin-Qiao/concordia-style) · [Codebase to Wiki](https://github.com/Gavin-Qiao/codebase-to-wiki) · [Obsidian Dollar Smith](https://github.com/Gavin-Qiao/obsidian-dollar-smith)
+Outils principaux : **Python · TypeScript · Lean 4 · modélisation statistique · plans d’expérience · systèmes ML · Cloudflare**.
 
-## Recherche en cours
+## CV sous forme de code
 
-La plupart de ces travaux ne sont pas encore publiés; leurs dépôts demeurent donc volontairement privés. Les résumés décrivent la question de recherche et l’état actuel sans présenter un résultat inachevé comme un fait établi.
-
-| Programme | Axe de recherche | État actuel |
-| --- | --- | --- |
-| **Proximity Evidence Atlas (Psi)** | Représenter la structure révélée par des preuves de proximité sans imposer prématurément une partition unique | Manuscrit et implémentation en cours; **premier prix, symposium doctoral SDPS 2026** |
-| **Mensura** | Tirer de comparaisons clairsemées uniquement les relations réellement identifiées, avec ordres partiels et abstention de principe | Développement théorique et informatique actif |
-| **Probatio** | Tester, à budget égal, si une organisation agentique qui conserve ses preuves améliore ce qu’un même modèle faillible peut justifier | Qualification expérimentale en cours; aucun gain de performance revendiqué à ce stade |
-| **Mesure de tolérance (MoT)** | Certifier quand une similarité statistique locale suffit pour une action et une fonction de perte déclarées | Théorie centrale en développement; domaine d’application encore ouvert |
-
-Je contribue aussi à **Noesis**, projet qui relie connaissances publiques et autonomie au moyen de moniteurs formels et de simulation de vol, ainsi qu’à **PISA Creative LLM**, qui compare les jugements de modèles et d’évaluateurs humains sur des réponses de pensée créative.
-
-## Ma façon de programmer
-
-```text
-rendre l’incertitude explicite
-préserver les preuves derrière chaque affirmation
-rendre les défaillances observables
-figer l’environnement exact d’un résultat
-automatiser la vérification avant l’affirmation
-```
-
-Mes outils courants sont **Python, TypeScript, Lean 4, Rust, SQL, Cloudflare, FastAPI, Astro, Bun, Docker, OpenCV et CI/CD**. Je passe volontiers d’une spécification mathématique au protocole expérimental, puis à l’interface, au déploiement et à la reprise après incident.
-
-Ce dépôt de profil est lui-même un logiciel : un moteur bilingue de **CV sous forme de code**, avec un modèle de contenu typé, trois variantes de document, une feuille de style d’impression et une vérification CI qui refuse un paquet navigateur périmé.
+Ce dépôt de profil contient mon CV bilingue sous forme de système de publication typé : un modèle de contenu, des éditions anglaise et française, trois variantes de document, une feuille de style d’impression et une vérification CI qui refuse un paquet navigateur périmé.
 
 ```bash
 bun install
@@ -118,8 +94,8 @@ bun run dev
 
 - **Doctorant**, génie de l’information et des systèmes, Université Concordia — parcours accéléré, 4,30/4,30
 - **B. Sc.**, mathématiques et informatique, Université McGill
-- **Fondateur**, [Telotia](https://telotia.com) — systèmes d’IA attentifs aux preuves, actuellement en R-D préproduit
-- **Directeur TI**, Society for Design and Process Science — [sdpsnet.org](https://sdpsnet.org)
+- **Cofondateur**, [Telotia](https://telotia.com) — systèmes d’IA attentifs aux preuves en R-D préproduit
+- **Directeur TI bénévole**, Society for Design and Process Science — [sdpsnet.org](https://sdpsnet.org)
 - Français et anglais courants · mandarin langue maternelle
 
 > *Il est toujours, partout et pour quiconque, un tort de croire quoi que ce soit sur la base d’une preuve insuffisante.*<br>

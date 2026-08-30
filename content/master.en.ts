@@ -59,34 +59,28 @@ const en: CVDocument = {
           title: "Selected Research Projects",
           items: [
             {
-              name: "Probatio",
-              tag: "Epistemic Accumulation &middot; Verifier-Grounded LLM Research",
-              time: "Active",
-              body: "Designed a controlled instrument for measuring the <strong>organization&ndash;generation boundary</strong>: one fixed open-weight model works alone or inside a deterministic research organization under matched evidence and resource budgets. Lean&nbsp;4 provides cold kernel checks; sealed targets, retained trajectories, failed attempts, and narrow claim levels keep correctness distinct from novelty or informal fidelity."
-            },
-            {
-              name: "Mensura",
-              tag: "Error-Controlled Comparative Measurement",
-              time: "Active",
-              body: "Developing claim-aware comparative measurement through two coupled layers: adaptive evidence acquisition and inversion from completed comparison experiments to task quality or latent structure. Mensura seeks only supportable outputs &mdash; pair relations, partial orders, rank sets, identification regions, decisions, or abstention &mdash; while retaining the complete comparison history."
+              name: "Proximity Evidence Atlas",
+              tag: "Unsupervised Structure Recovery &middot; Proximity Evidence",
+              time: "Active &middot; Private",
+              body: "Developing an evidence atlas for proximity-based structure discovery without a preset number of groups or one forced partition. The system preserves competing local structures and permits non-decision when the evidence does not support a unique answer. Unpublished manuscript and implementation remain private during active development."
             },
             {
               name: "Measure of Tolerance (MoT)",
               tag: "Data-Certified Locality",
-              time: "Active",
+              time: "Active &middot; Private",
               body: "Developing simultaneous, anytime-valid homogeneity certificates over points and regions, then testing whether downstream decisions can inherit explicit loss bounds and fallback. One bounded application showed safe work avoidance under its fixed contract; another route was rejected when a simpler substitute sufficed. Neither result implies operational time or resource savings."
             },
             {
-              name: "Psi",
-              tag: "Exploratory Clustering &middot; with Prof. Yong Zeng",
-              time: "Active",
-              body: "Developing proximity-based structure discovery without a preset number of groups. Manuscript in preparation."
+              name: "Probatio",
+              tag: "Epistemic Accumulation &middot; Verifier-Grounded LLM Research",
+              time: "Qualification &middot; Private",
+              body: "Designed a controlled instrument for measuring the <strong>organization&ndash;generation boundary</strong>: one fixed open-weight model works alone or inside a deterministic research organization under matched evidence and resource budgets. Lean&nbsp;4 provides cold kernel checks; sealed targets, retained trajectories, failed attempts, and narrow claim levels keep correctness distinct from novelty or informal fidelity. No performance lift is claimed yet."
             },
             {
-              name: "Proximity Atlas",
-              tag: "Proximity Evidence",
-              time: "Active",
-              body: "Developing an atlas of proximity evidence rather than one accepted clustering; non-decision remains allowed. Manuscript in preparation."
+              name: "Mensura",
+              tag: "Error-Controlled Comparative Measurement",
+              time: "Active &middot; Private",
+              body: "Developing claim-aware comparative measurement through two coupled layers: adaptive evidence acquisition and inversion from completed comparison experiments to task quality or latent structure. Mensura seeks only supportable outputs &mdash; pair relations, partial orders, rank sets, identification regions, decisions, or abstention &mdash; while retaining the complete comparison history."
             }
           ]
         },
@@ -139,7 +133,7 @@ const en: CVDocument = {
               body: "Built an executable backbone for chambered, traceable reasoning: typed contexts and roles, adversarial debate, experiment receipts, governed synthesis, and explicit closure conditions. A Rust kernel, embedded state, schemas, and conformance tooling keep generated reasoning distinct from authoritative state."
             },
             {
-              name: "Noesis",
+              name: "CONCIOUS",
               tag: "Knowledge-Grounded Flight Autonomy",
               time: "Active research",
               body: "Built a public-knowledge-to-autonomy research stack connecting page-cited POH/FAA constraints and simulator affordances to formal monitors, scripted controllers, learned residuals, and cross-FDM evaluation. Negative transfer tests determine where learning earns a role; all current evidence is simulator research, not certification or operational flight material."
@@ -152,7 +146,7 @@ const en: CVDocument = {
             },
             {
               name: "SDPS Society &amp; Conference Platform",
-              tag: "IT Director &middot; Production Engineering",
+              tag: "Volunteer IT Director",
               time: "2025&ndash;Present",
               body: "Built and operate the Society and SDPS 2026 platform across submissions, peer review, workshop portals, registration, payments, receipts, administration, people and heritage content, and recovered publication archives using Astro, Bun, and Cloudflare Workers/D1/R2."
             },
@@ -242,11 +236,11 @@ const en: CVDocument = {
             },
             {
               name: "First Place, Doctoral Symposium",
-              tag: "SDPS 2026 &middot; Psi",
+              tag: "SDPS 2026",
               time: "2026"
             },
             {
-              name: "IT Director",
+              name: "Volunteer IT Director",
               tag: "Society of Design and Process Science (SDPS)",
               time: "Present",
               body: "Built and operate the SDPS platform (<a href=\"https://sdpsnet.org\">sdpsnet.org</a>)."

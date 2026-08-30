@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Programming-forward GitHub profile and print-perfect bilingual CVs as code.",
+  "description": "Research profile and print-perfect bilingual CVs as code.",
   "scripts": {
     "dev": "bun server.ts",
     "build": "bun build src/main.ts --outfile=dist/cv.js --format=iife",
