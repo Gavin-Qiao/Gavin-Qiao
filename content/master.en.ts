@@ -236,14 +236,22 @@ const en: CVDocument = {
           title: "Service &amp; Honors",
           items: [
             {
+              name: "Outstanding Service Award",
+              tag: "Society for Design and Process Science (SDPS) &middot; IT support",
+              time: "2026"
+            },
+            {
+              name: "First Place, Doctoral Symposium",
+              tag: "SDPS 2026 &middot; Psi",
+              time: "2026"
+            },
+            {
               name: "IT Director",
               tag: "Society of Design and Process Science (SDPS)",
               time: "Present",
-              body: "End-to-end design, development, and operation of the SDPS conference platform (<a href=\"https://sdpsnet.org\">sdpsnet.org</a>)."
+              body: "Built and operate the SDPS platform (<a href=\"https://sdpsnet.org\">sdpsnet.org</a>)."
             },
-            { name: "Concordia Merit Scholarship", time: "2023" },
-            { name: "TCPS 2 Certification", tag: "Tri-Council Policy Statement on Research Ethics" },
-            { name: "Quality Award, Festival de Robotique", tag: "FIRST Robotics, Montr&eacute;al Regional", time: "2017" }
+            { name: "Concordia Merit Scholarship", time: "2023" }
           ]
         },
         {

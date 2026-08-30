@@ -416,14 +416,22 @@
             title: "Service &amp; Honors",
             items: [
               {
+                name: "Outstanding Service Award",
+                tag: "Society for Design and Process Science (SDPS) &middot; IT support",
+                time: "2026"
+              },
+              {
+                name: "First Place, Doctoral Symposium",
+                tag: "SDPS 2026 &middot; Psi",
+                time: "2026"
+              },
+              {
                 name: "IT Director",
                 tag: "Society of Design and Process Science (SDPS)",
                 time: "Present",
-                body: 'End-to-end design, development, and operation of the SDPS conference platform (<a href="https://sdpsnet.org">sdpsnet.org</a>).'
+                body: 'Built and operate the SDPS platform (<a href="https://sdpsnet.org">sdpsnet.org</a>).'
               },
-              { name: "Concordia Merit Scholarship", time: "2023" },
-              { name: "TCPS 2 Certification", tag: "Tri-Council Policy Statement on Research Ethics" },
-              { name: "Quality Award, Festival de Robotique", tag: "FIRST Robotics, Montr&eacute;al Regional", time: "2017" }
+              { name: "Concordia Merit Scholarship", time: "2023" }
             ]
           },
           {
@@ -674,14 +682,22 @@
             title: "Engagement et distinctions",
             items: [
               {
+                name: "Outstanding Service Award",
+                tag: "Society for Design and Process Science (SDPS) &middot; soutien informatique",
+                time: "2026"
+              },
+              {
+                name: "Premier prix, symposium doctoral",
+                tag: "SDPS 2026 &middot; Psi",
+                time: "2026"
+              },
+              {
                 name: "Directeur TI",
                 tag: "Society for Design and Process Science (SDPS)",
                 time: "Aujourd&rsquo;hui",
-                body: 'Conception, d&eacute;veloppement et exploitation de bout en bout de la plateforme de conf&eacute;rence SDPS (<a href="https://sdpsnet.org">sdpsnet.org</a>).'
+                body: 'Conception et exploitation de la plateforme SDPS (<a href="https://sdpsnet.org">sdpsnet.org</a>).'
               },
-              { name: "Bourse au m&eacute;rite de Concordia", time: "2023" },
-              { name: "Certification EPTC&nbsp;2", tag: "&Eacute;nonc&eacute; de politique des trois Conseils &mdash; &eacute;thique de la recherche" },
-              { name: "Prix Qualit&eacute;, Festival de robotique", tag: "FIRST Robotics, r&eacute;gional de Montr&eacute;al", time: "2017" }
+              { name: "Bourse au m&eacute;rite de Concordia", time: "2023" }
             ]
           },
           {

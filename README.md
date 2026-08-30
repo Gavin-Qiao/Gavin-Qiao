@@ -1,195 +1,142 @@
 <!--
   GitHub profile README for Gavin-Qiao (Mohan Qiao).
   French edition: README.fr.md
-
-  Motion kit — Neo-Plasticism / De Stijl:
-  - neo-01-grid.gif — slow mechanical grid + name in white plane
-  - readme-typing-svg (dual-mode), summary cards, ghchart (Mondrian red)
-  Motto (Clifford) once under the header only.
 -->
 
 <div align="center">
   <img
     src="./assets/banners/neo-01-grid.gif"
-    alt="Mohan Qiao — Neo-Plasticism banner"
+    alt="Animated Neo-Plasticist composition bearing the name Mohan Qiao"
     width="100%"
   />
-</div>
 
-<!-- Typing roles: dual-mode via prefers-color-scheme (light ink / dark paper) -->
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3200&pause=900&color=E6EDF3&center=true&vCenter=true&multiline=false&width=640&height=36&lines=AI+%26+LLM-agent+engineer;PhD+%40+Concordia+University;Founder+%40+Telotia;IT+Director+%40+SDPS"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3200&pause=900&color=1F2328&center=true&vCenter=true&multiline=false&width=640&height=36&lines=AI+%26+LLM-agent+engineer;PhD+%40+Concordia+University;Founder+%40+Telotia;IT+Director+%40+SDPS"
-    />
-    <img
-      src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3200&pause=900&color=E30613&center=true&vCenter=true&multiline=false&width=640&height=36&lines=AI+%26+LLM-agent+engineer;PhD+%40+Concordia+University;Founder+%40+Telotia;IT+Director+%40+SDPS"
-      alt="Roles: AI & LLM-agent engineer · PhD @ Concordia · Founder @ Telotia · IT Director @ SDPS"
-    />
-  </picture>
-</p>
+### Machine learning researcher & research engineer
 
-<div align="center">
+**Auditable AI · statistical measurement · agent infrastructure · production systems**
 
-**EN** · [**FR**](./README.fr.md)
+I turn uncertain ideas into testable research and software that has to hold up in use.
 
-**Trustworthy & governed multi-agent systems**
+[**EN**](./README.md) · [**FR**](./README.fr.md)
 
-PhD student · Information & Systems Engineering · Concordia University<br>
-Founder, [Telotia](https://telotia.com) · Montréal · bilingual EN / FR
-
-[![Website](https://img.shields.io/badge/telotia.com-000000?style=flat-square&logo=safari&logoColor=white)](https://telotia.com)
-[![SDPS](https://img.shields.io/badge/sdpsnet.org-0055A4?style=flat-square&logo=cloudflare&logoColor=white)](https://sdpsnet.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-E30613?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohan-qiao)
-[![Email](https://img.shields.io/badge/mohan.qiao@mail.concordia.ca-000000?style=flat-square&logo=gmail&logoColor=FFCC00)](mailto:mohan.qiao@mail.concordia.ca)
-[![GitHub](https://img.shields.io/badge/Gavin--Qiao-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Gavin-Qiao)
-
-<br/>
-
-> *It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.*  
-> — W. K. Clifford, *The Ethics of Belief* (1877)
-
-I build systems that treat claims as claims until the evidence says otherwise.
+[![SDPS](https://img.shields.io/badge/sdpsnet.org-0055A4?style=flat-square&logo=cloudflare&logoColor=white)](https://sdpsnet.org)
+[![Telotia](https://img.shields.io/badge/telotia.com-111111?style=flat-square&logo=safari&logoColor=white)](https://telotia.com)
+[![Email](https://img.shields.io/badge/email-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:mohan.qiao@mail.concordia.ca)
+[![CV build](https://github.com/Gavin-Qiao/Gavin-Qiao/actions/workflows/ci.yml/badge.svg)](https://github.com/Gavin-Qiao/Gavin-Qiao/actions/workflows/ci.yml)
 
 </div>
 
----
+> **2026 distinctions** · **First Place**, SDPS Doctoral Symposium — Psi · **Outstanding Service Award**, SDPS — outstanding contributions in IT support
 
-## Featured build — [sdpsnet.org](https://sdpsnet.org)
+## Systems I ship
 
-Primary builder of the Society for Design and Process Science web platform — product, stack, data recovery, shipping, and day-to-day operations.
+I work across research tooling, model infrastructure, computer vision, and production web systems. The strongest public evidence is below; current research code stays private until its manuscripts are ready.
 
-| | |
-| --- | --- |
-| **Society site** | [sdpsnet.org](https://sdpsnet.org) — membership, journal, history, leadership |
-| **Conference** | [2026.sdpsnet.org](https://2026.sdpsnet.org) — SDPS 2026 · Leuven · 23–26 Aug 2026 |
-| **Stack** | Astro · TypeScript · Cloudflare (Workers / D1 / R2) · payments · transactional email |
-| **Scope** | Registration, paper submission, billing, release gating, automated tests |
+### 01 / [Organon](https://github.com/Gavin-Qiao/organon) — research memory that knows what it can defend
 
-Recovered the society’s data after a serious compromise of the predecessor server, then rebuilt and now operate the live stack — including service billing (Cloudflare, Resend).
+**TypeScript · Bun · Markdown · TeX · Codex & Claude Code plugins**
 
----
+A released two-plugin research toolchain. **Promptus** keeps provenance-bearing knowledge, decisions, dead ends, and epistemic status across long agent sessions. **Editio** turns validated material into auditable draft, publication, and blind-review renders. The repository dogfoods its own knowledge system and tests the Claude Code and Codex adapters across macOS, Linux, and Windows.
 
-## What I work on
+[Read the architecture](https://github.com/Gavin-Qiao/organon#anatomy) · [Install the plugins](https://github.com/Gavin-Qiao/organon#install) · [See releases](https://github.com/Gavin-Qiao/organon/releases)
 
-I design **governed multi-agent LLM systems**: orchestration, evaluation, guardrails, and audit-grade provenance — from formally verified proof search (Lean 4) to production platforms for regulated workflows.
+### 02 / [vserve](https://github.com/Gavin-Qiao/vserve) — operate local LLM inference without babysitting it
 
-| Focus | What that means in practice |
-| --- | --- |
-| **Trustworthy agents** | Multi-agent orchestration with explicit roles, failure modes, and closure criteria |
-| **Evidence & assurance** | Source-preserved receipts, monitors, and claim ladders that survive scrutiny |
-| **Human & model evaluation** | Cross-cultural creativity assessment, calibrated scoring, interpretable eval |
+**Python · uv · vLLM · llama.cpp · CUDA · systemd**
 
-Currently: PhD at Concordia, developing Telotia as pre-product R&D, and shipping SDPS as above.
+A public CLI for the full workstation inference lifecycle: model discovery and download, VRAM-aware tuning, vLLM or llama.cpp backend selection, tool-parser detection, saved profiles, health checks, benchmarking, runtime diagnosis, and safe service coordination. It grew from a convenience script into a tested operational layer for rapidly changing inference runtimes.
 
----
+[Browse the code](https://github.com/Gavin-Qiao/vserve) · [Read the command surface](https://github.com/Gavin-Qiao/vserve#commands) · [See releases](https://github.com/Gavin-Qiao/vserve/releases)
 
-## Selected work
+### 03 / [SDPS](https://sdpsnet.org) — conference and society infrastructure in production
 
-### Telotia — pre-product R&D
-Software for **claim-to-evidence validation**: take a report and a body of evidence you trust, break the report into atomic claims, and for each one return supporting or contradicting evidence — or flag that none exists — with a citation-backed receipt and a graded verdict. It is not a chatbot and does not replace expert sign-off; it makes sure nothing important slipped through before a skeptical reviewer sees the document.
+**Astro · TypeScript · Bun · Cloudflare Workers / D1 / R2 · payments · transactional email**
 
-Lead product hypothesis: a CAPA / quality-investigation workbench for medical-device quality teams.
-→ [telotia.com](https://telotia.com)
+I designed, rebuilt, and operate the Society for Design and Process Science platform and its [SDPS 2026 conference system](https://2026.sdpsnet.org): submissions, peer review, registration, workshops, payments, receipts, administration, membership, people and heritage content, and recovered publication archives. The source remains private because it contains the operational system; the deployed product is public.
 
-### Research highlights
-- **Probatio** — matched experiments comparing one fixed open-weight LLM alone and inside an organized proof-search system, with sealed evidence, retained trajectories, and Lean 4 kernel verification
-- **Mensura** — claim-aware pairwise measurement separating evidence acquisition from measurement inversion, with relations, partial orders, identification regions, and abstention
-- **Measure of Tolerance (MoT)** — simultaneous local homogeneity certificates designed to govern downstream actions with explicit loss bounds and fallback
-- **Psi** — unsupervised structure recovery from proximity, without a preset number of groups. Manuscript in preparation.
-- **Proximity Atlas** — organizes proximity evidence instead of forcing a single partition; non-decision stays allowed. Manuscript in preparation.
-- **Noesis** — public-knowledge-to-autonomy research spanning formal monitors, scripted and learned control, and cross-FDM tests that determine where learning actually transfers
-- **PISA Creative LLM** — research framework comparing LLM and human judgments of PISA 2022 creative-thinking responses through pairwise, holistic, and criteria-based assessment
+This work received the **2026 SDPS Outstanding Service Award** for outstanding contributions in IT support.
 
----
+[Society platform](https://sdpsnet.org) · [SDPS 2026](https://2026.sdpsnet.org)
 
-## Stack I reach for
+### 04 / [Expresso Calib](https://github.com/Gavin-Qiao/expresso-calib) — live multi-camera calibration for robots
+
+**Python · FastAPI · OpenCV · WebSocket · Swift · browser UI**
+
+A local-network ChaRuCo calibration console that ingests multiple camera streams, maintains independent calibration accumulators, focuses the strongest live detection, reports resolution-aware RMS quality, and preserves accepted-frame evidence. It also generates the physical target for an iPad and ships a small native macOS camera bridge.
+
+[Browse the code](https://github.com/Gavin-Qiao/expresso-calib) · [Inspect the trust model](https://github.com/Gavin-Qiao/expresso-calib#trust-model)
 
 ```text
-AI / agents     Python · Lean 4 · RAG · eval & guardrails · neuro-symbolic · RL
-Languages       TypeScript · Rust · Elixir · SQL · C/C++
-Platforms       Cloudflare (Workers / D1 / R2) · Astro · Bun · FastAPI · Docker
-Methods         Evidence governance · formal verification · experiment design
+public/
+├── organon/          TypeScript research-memory and paper toolchain
+├── vserve/           Python GPU-inference operations
+├── expresso-calib/   Python + Swift robot-camera calibration
+├── concordia-style/  React + Tailwind design-system foundations
+└── codebase-to-wiki/ agent skill for navigable code documentation
+
+production/
+└── sdps-2026/        Astro + Cloudflare conference platform
 ```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Lean_4-000000?style=flat-square&logo=leanpub&logoColor=white" alt="Lean 4"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+More public work: [Concordia Style](https://github.com/Gavin-Qiao/concordia-style) · [Codebase to Wiki](https://github.com/Gavin-Qiao/codebase-to-wiki) · [Obsidian Dollar Smith](https://github.com/Gavin-Qiao/obsidian-dollar-smith)
 
----
+## Research in active development
 
-## Elsewhere on this profile
+Most of this work is unpublished, so its repositories are intentionally private. These summaries state the research question and present status without treating an unfinished result as established.
 
-| Repo | What it is |
-| --- | --- |
-| [**vserve**](https://github.com/Gavin-Qiao/vserve) | CLI for managing vLLM inference on GPU workstations — download, tune, serve, fan control |
-| [**organon**](https://github.com/Gavin-Qiao/organon) | Research / systems tooling |
-| [**concordia-style**](https://github.com/Gavin-Qiao/concordia-style) | Concordia University design system foundations (React + Tailwind v4) |
+| Programme | Research direction | Present status |
+| --- | --- | --- |
+| **Proximity Evidence Atlas (Psi)** | Recover and represent structure from proximity evidence without forcing one premature partition | Active manuscript and implementation; **First Place, SDPS 2026 Doctoral Symposium** |
+| **Mensura** | Turn sparse pairwise evidence into only those comparative claims the evidence actually identifies, with partial orders and principled abstention | Active theoretical and computational development |
+| **Probatio** | Test whether organized, evidence-preserving agent workflows improve what a fixed fallible model can justify under matched budgets | Experimental qualification in progress; no performance lift claimed yet |
+| **Measure of Tolerance (MoT)** | Certify when local statistical similarity is sufficient for a declared downstream action and loss | Core theory under development; application frontier open |
 
-This repository also hosts **CV as code** — typed content files, one print-grade stylesheet, EN/FR editions, reproducible PDF export. Open `index.html` (or `bun run dev`) to view; edit `content/master.en.ts`.
+I also work on **Noesis**, a public-knowledge-to-autonomy project spanning formal monitors and flight simulation, and **PISA Creative LLM**, which compares model and human judgments of creative-thinking responses.
 
----
+## How I program
 
-## Snapshot
+```text
+make uncertainty explicit
+preserve the evidence behind a claim
+make failure observable
+freeze what a result actually ran on
+automate the check before automating the assertion
+```
 
-<!-- github-readme-stats.vercel.app is currently DEPLOYMENT_PAUSED; using profile-summary-cards.
-     Dual-mode: light vs dark themes via <picture> + prefers-color-scheme. -->
-<div align="center">
+My usual working set is **Python, TypeScript, Lean 4, Rust, SQL, Cloudflare, FastAPI, Astro, Bun, Docker, OpenCV, and CI/CD**. I am comfortable moving from mathematical specification to experiment harness, interface, deployment, and incident recovery.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gavin-Qiao&theme=github_dark" />
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gavin-Qiao&theme=github" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gavin-Qiao&theme=github_dark" />
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gavin-Qiao&theme=github" alt="Top languages" />
-</picture>
+This profile repository is also software: a typed, bilingual **CV-as-code** renderer with one content model, three document variants, one print-grade stylesheet, and a CI check that refuses a stale browser bundle.
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Gavin-Qiao&theme=dark&hide_border=true&border_radius=0&ring=E30613&fire=E30613&currStreakNum=E30613" />
-  <img height="150" src="https://streak-stats.demolab.com/?user=Gavin-Qiao&theme=default&hide_border=true&border_radius=0&background=FFFFFF&ring=E30613&fire=E30613&currStreakLabel=1F2328&sideLabels=1F2328&dates=0055A4&sideNums=1F2328&currStreakNum=E30613" alt="GitHub streak" />
-</picture>
-
-<br/><br/>
-
-<!-- Contribution calendar — Mondrian red (readable on both themes) -->
-<img src="https://ghchart.rshah.org/E30613/Gavin-Qiao" alt="Contribution calendar" width="100%"/>
-
-</div>
-
----
+```bash
+bun install
+bun run check
+bun run build
+bun run dev
+```
 
 ## Background
 
-| | |
-| --- | --- |
-| **Ph.D. student** Information & Systems Engineering | Concordia University · 2024– · 4.30/4.30 · accelerated pathway |
-| **Graduate studies** Quality Systems Engineering | Concordia University · 2023–2024 · transferred to PhD before degree completion · Merit Scholarship |
-| **B.Sc.** Mathematics & Computer Science | McGill University · joint major · 2019–2022 |
-| **Service** | IT Director, Society of Design and Process Science (SDPS) — [sdpsnet.org](https://sdpsnet.org) |
+- **PhD student**, Information & Systems Engineering, Concordia University — accelerated pathway, 4.30/4.30
+- **BSc**, Mathematics & Computer Science, McGill University
+- **Founder**, [Telotia](https://telotia.com) — evidence-aware AI systems, currently in pre-product R&D
+- **IT Director**, Society for Design and Process Science — [sdpsnet.org](https://sdpsnet.org)
+- English and French fluent · Mandarin Chinese native
 
-Also: teaching assistant (INSE 6411 — Product Design Theory & Methodology), research assistantships in UAV remote sensing and cyber-physical IoT security, and co-authorship on cross-cultural cognitive flexibility work from PISA creative problem-solving (under review).
-
----
+> *It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.*<br>
+> — W. K. Clifford, *The Ethics of Belief* (1877)
 
 <div align="center">
 
-**Open to collaboration** on agent reliability, evidence-governed AI systems, and research that has to hold up outside the demo.
+**Open to research engineering, applied ML, and collaborations where correctness matters after the demo.**
 
-[Website](https://telotia.com) · [SDPS](https://sdpsnet.org) · [LinkedIn](https://linkedin.com/in/mohan-qiao) · [Email](mailto:mohan.qiao@mail.concordia.ca) · [GitHub](https://github.com/Gavin-Qiao) · [Français](./README.fr.md)
+[LinkedIn](https://linkedin.com/in/mohan-qiao) · [Email](mailto:mohan.qiao@mail.concordia.ca) · [SDPS](https://sdpsnet.org) · [Telotia](https://telotia.com) · [Français](./README.fr.md)
+
+<br/>
+
+<img
+  src="./assets/banners/neo-01-footer.gif"
+  alt="Animated Neo-Plasticist footer"
+  width="100%"
+/>
 
 </div>
