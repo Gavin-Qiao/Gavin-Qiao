@@ -1,5 +1,13 @@
 # Generated exports — rebuild with the headless command in the README
 *.pdf
+!cv/academic/Mohan_Qiao_Academic_CV.pdf
+
+# LaTeX intermediates
+cv/academic/.build/
+cv/academic/*.aux
+cv/academic/*.log
+cv/academic/*.out
+cv/academic/*.synctex.gz
 
 # Local job application materials (CVs, prep notes, outreach)
 applications/

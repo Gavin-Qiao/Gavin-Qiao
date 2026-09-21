@@ -207,8 +207,8 @@
     title: "Mohan Qiao CV",
     kicker: "Curriculum Vitae",
     name: "Mohan Qiao",
-    subtitle: "Machine Learning Researcher &middot; Epistemic Accumulation &middot; Auditable AI Systems",
-    summary: "PhD researcher studying how fallible human and machine agents can contribute to <strong>cumulative, auditable, and defensible knowledge</strong>. I build controlled research instruments spanning verifier-grounded LLM reasoning, comparative measurement, certified locality, and exploratory clustering. B.Sc. Mathematics &amp; Computer Science (McGill); PhD student at Concordia through an accelerated pathway. Bilingual EN/FR &middot; Montr&eacute;al.",
+    subtitle: "Machine learning researcher &middot; Statistical inference &middot; Research software",
+    summary: 'I study how computational systems collect evidence and use it to draw reliable conclusions. My work covers proximity structure, shared statistical inference, noisy comparisons, and learning from verified reasoning. Mathematics and computer science background (McGill); PhD studies at Concordia through an accelerated pathway. <a href="./cv/academic/Mohan_Qiao_Academic_CV.pdf">Detailed academic CV and research abstracts</a>.',
     sidebar: {
       logo: {
         src: "./assets/concordia-wordmark-transparent.png",
@@ -229,11 +229,7 @@
         "Statistical Experiment Design",
         "Comparative Measurement",
         "Research Software Engineering"
-      ],
-      quote: {
-        title: "Capability is not warrant",
-        text: "Building AI agents whose outputs you can audit, not merely trust."
-      }
+      ]
     },
     pages: [
       {
@@ -244,27 +240,27 @@
             items: [
               {
                 name: "Proximity Evidence Atlas",
-                tag: "Unsupervised Structure Recovery &middot; Proximity Evidence",
-                time: "Active &middot; Private",
-                body: "Developing an evidence atlas for proximity-based structure discovery without a preset number of groups or one forced partition. The system preserves competing local structures and permits non-decision when the evidence does not support a unique answer. Unpublished manuscript and implementation remain private during active development."
+                tag: "Multiscale proximity structure",
+                time: "Seeking applications",
+                body: "Developed a two-scale representation that records connected components across neighbourhood support and linkage scales. It retains crossing groupings that a single hierarchy can lose; application-specific readers select groupings or actions. The theory and implementation are developed. Current work seeks a useful advantage over strong simpler methods."
               },
               {
                 name: "Measure of Tolerance (MoT)",
-                tag: "Data-Certified Locality",
-                time: "Active &middot; Private",
-                body: "Developing simultaneous, anytime-valid homogeneity certificates over points and regions, then testing whether downstream decisions can inherit explicit loss bounds and fallback. One bounded application showed safe work avoidance under its fixed contract; another route was rejected when a simpler substitute sufficed. Neither result implies operational time or resource savings."
+                tag: "Simultaneous inference and evidence reuse",
+                time: "Theoretical preprint prepared",
+                body: "Developed local confidence fields and loss-transfer arguments for sharing observations across related decisions with joint guarantees. Implementations account for numerical error and provide fallback outcomes. Application work asks whether a complete model-error audit can cost less than strong methods using the same observations."
               },
               {
                 name: "Probatio",
-                tag: "Epistemic Accumulation &middot; Verifier-Grounded LLM Research",
-                time: "Qualification &middot; Private",
-                body: "Designed a controlled instrument for measuring the <strong>organization&ndash;generation boundary</strong>: one fixed open-weight model works alone or inside a deterministic research organization under matched evidence and resource budgets. Lean&nbsp;4 provides cold kernel checks; sealed targets, retained trajectories, failed attempts, and narrow claim levels keep correctness distinct from novelty or informal fidelity. No performance lift is claimed yet."
+                tag: "Learning from verified experience",
+                time: "Experiments",
+                body: "Built a pipeline for collecting Lean-checked proof attempts, preparing training data, running matched LoRA experiments, and evaluating held-out problems. Experiments separate feedback and memory effects from weight updates and compare correction histories with successful endpoints. The first pilot did not establish a reliable held-out gain."
               },
               {
                 name: "Mensura",
-                tag: "Error-Controlled Comparative Measurement",
-                time: "Active &middot; Private",
-                body: "Developing claim-aware comparative measurement through two coupled layers: adaptive evidence acquisition and inversion from completed comparison experiments to task quality or latent structure. Mensura seeks only supportable outputs &mdash; pair relations, partial orders, rank sets, identification regions, decisions, or abstention &mdash; while retaining the complete comparison history."
+                tag: "Measurement from noisy comparisons",
+                time: "Theory and working testbed",
+                body: "Developing sequential comparison selection and inference for partial orders and rank intervals. Major results address shared confidence regions, asymptotic acquisition cost, and conditions for interpreting response comparisons as latent-attribute measurements. The testbed includes synthetic experiments and PISA creative-thinking responses."
               }
             ]
           },
@@ -274,7 +270,7 @@
             items: [
               {
                 name: "Ph.D. Student, Information &amp; Systems Engineering",
-                detail: ["Concordia University", "4.30 / 4.30", "Accelerated pathway from graduate studies"],
+                detail: ["Concordia University", "4.30 / 4.30", "Coursework completed", "Accelerated pathway from graduate studies"],
                 time: "2024&ndash;Present"
               },
               {
@@ -303,10 +299,10 @@
             title: "Research Projects",
             items: [
               {
-                name: "Telotia",
-                tag: "Co-Founder &middot; Pre-Product R&amp;D",
-                time: "Ongoing",
-                body: "Developing claim-to-evidence validation for regulated quality work. The system decomposes reports into reviewable claims, returns support, contradiction, or absence with source-preserved receipts, and flags uncertainty for expert review; current demonstrations support product discovery, not public performance claims or replacement of domain sign-off."
+                name: "Gauging-Psi",
+                tag: "Hierarchical clustering",
+                time: "Draft review pending",
+                body: "Implemented adaptive top-down partitioning using gap, mode, valley, and level cues; completed evaluation, manuscript preparation, and reproducibility scripts. The TPAMI-targeted draft awaits review and research-integrity clearance. This project is currently paused."
               },
               {
                 name: "Principia",
@@ -316,9 +312,9 @@
               },
               {
                 name: "CONCIOUS",
-                tag: "Knowledge-Grounded Flight Autonomy",
-                time: "Active research",
-                body: "Built a public-knowledge-to-autonomy research stack connecting page-cited POH/FAA constraints and simulator affordances to formal monitors, scripted controllers, learned residuals, and cross-FDM evaluation. Negative transfer tests determine where learning earns a role; all current evidence is simulator research, not certification or operational flight material."
+                tag: "Aviation knowledge and simulation",
+                time: "Role ended August 13, 2026",
+                body: "Designed the architecture and led the Concordia team's technical work: typed aviation knowledge, temporal-logic monitors, a CUDA Cessna 172 surrogate, and evaluation across JSBSim and X-Plane. Reports examine scripted and learned control, transfer failures, and evaluator design. Paper writing and IP clearance remain pending."
               },
               {
                 name: "PISA Creative LLM",
@@ -329,7 +325,7 @@
               {
                 name: "SDPS Society &amp; Conference Platform",
                 tag: "Volunteer IT Director",
-                time: "2025&ndash;Present",
+                time: "2026-present",
                 body: "Built and operate the Society and SDPS 2026 platform across submissions, peer review, workshop portals, registration, payments, receipts, administration, people and heritage content, and recovered publication archives using Astro, Bun, and Cloudflare Workers/D1/R2."
               },
               {
@@ -467,8 +463,8 @@
     title: "CV de Mohan Qiao",
     kicker: "Curriculum Vitae",
     name: "Mohan Qiao",
-    subtitle: "Chercheur en apprentissage automatique &middot; Accumulation &eacute;pist&eacute;mique &middot; IA auditable",
-    summary: "Doctorant &eacute;tudiant comment des agents humains et artificiels faillibles peuvent contribuer &agrave; un <strong>savoir cumulatif, auditable et d&eacute;fendable</strong>. Je con&ccedil;ois des instruments de recherche contr&ocirc;l&eacute;s pour le raisonnement LLM v&eacute;rifi&eacute;, la mesure comparative, la localit&eacute; certifi&eacute;e et le regroupement exploratoire. B.&nbsp;Sc. en math&eacute;matiques et informatique (McGill); doctorant &agrave; Concordia par un parcours acc&eacute;l&eacute;r&eacute;. Bilingue FR/EN &middot; Montr&eacute;al.",
+    subtitle: "Chercheur en apprentissage automatique &middot; Inférence statistique &middot; Logiciels de recherche",
+    summary: `J'étudie comment les systèmes informatiques recueillent des données et les utilisent pour tirer des conclusions fiables : structures de proximité, inférence partagée, comparaisons bruitées et apprentissage à partir de raisonnements vérifiés. Formation en mathématiques et informatique (McGill); doctorat à Concordia par un parcours accéléré. <a href="./cv/academic/Mohan_Qiao_Academic_CV.pdf">CV universitaire détaillé et résumés de recherche, en anglais</a>.`,
     sidebar: {
       logo: {
         src: "./assets/concordia-wordmark-transparent.png",
@@ -489,11 +485,7 @@
         "Plans d&rsquo;exp&eacute;rience statistiques",
         "Mesure comparative",
         "G&eacute;nie logiciel de recherche"
-      ],
-      quote: {
-        title: "La capacit&eacute; n&rsquo;est pas une garantie",
-        text: "Des agents d&rsquo;IA dont on audite les r&eacute;sultats au lieu de simplement s&rsquo;y fier."
-      }
+      ]
     },
     pages: [
       {
@@ -504,27 +496,27 @@
             items: [
               {
                 name: "Proximity Evidence Atlas",
-                tag: "D&eacute;couverte non supervis&eacute;e de structure &middot; Preuves de proximit&eacute;",
-                time: "Actif &middot; Priv&eacute;",
-                body: "D&eacute;veloppement d&rsquo;un atlas de preuves pour d&eacute;couvrir une structure de proximit&eacute; sans fixer le nombre de groupes ni imposer une partition unique. Le syst&egrave;me conserve les structures locales concurrentes et permet la non-d&eacute;cision lorsque les preuves ne d&eacute;signent pas une r&eacute;ponse unique. Manuscrit et impl&eacute;mentation non publi&eacute;s pendant le d&eacute;veloppement."
+                tag: "Structure de proximité multi-échelle",
+                time: "Recherche d'applications",
+                body: "Représentation à deux échelles des composantes connexes selon le soutien local et la liaison entre observations. Elle conserve des regroupements croisés qu'une hiérarchie unique peut perdre; des règles propres à l'application choisissent un regroupement ou une action. Théorie et implémentation développées; avantage pratique sur les méthodes plus simples encore à établir."
               },
               {
                 name: "Mesure de tol&eacute;rance (MoT)",
-                tag: "Localit&eacute; certifi&eacute;e par les donn&eacute;es",
-                time: "Actif &middot; Priv&eacute;",
-                body: "D&eacute;veloppement de certificats simultan&eacute;s et valides &agrave; tout instant d&rsquo;homog&eacute;n&eacute;it&eacute; sur les points et r&eacute;gions, puis test de d&eacute;cisions h&eacute;ritant d&rsquo;une borne de perte et d&rsquo;un repli explicites. Une application born&eacute;e a permis d&rsquo;&eacute;viter du travail sous contrat fixe; une autre piste a &eacute;t&eacute; rejet&eacute;e lorsqu&rsquo;un substitut plus simple suffisait."
+                tag: "Inférence simultanée et réutilisation des observations",
+                time: "Prépublication théorique préparée",
+                body: "Champs de confiance locaux et arguments de transfert de perte permettant de partager les observations entre décisions avec garanties conjointes. Les implémentations traitent l'erreur numérique et les solutions de repli. L'application actuelle examine le coût d'un audit complet des erreurs de modèles face à des méthodes disposant des mêmes observations."
               },
               {
                 name: "Probatio",
-                tag: "Accumulation &eacute;pist&eacute;mique &middot; Recherche LLM v&eacute;rifi&eacute;e",
-                time: "Qualification &middot; Priv&eacute;",
-                body: "Conception d&rsquo;un instrument contr&ocirc;l&eacute; pour mesurer la <strong>fronti&egrave;re entre organisation et g&eacute;n&eacute;ration</strong>&nbsp;: un m&ecirc;me mod&egrave;le ouvert fixe travaille seul ou dans une organisation de recherche d&eacute;terministe, &agrave; preuves et budgets appari&eacute;s. Les v&eacute;rifications &agrave; froid de Lean&nbsp;4, les cibles scell&eacute;es, les trajectoires conserv&eacute;es et les niveaux d&rsquo;affirmation distinguent correction formelle, nouveaut&eacute; et fid&eacute;lit&eacute; informelle. Aucun gain de performance n&rsquo;est encore revendiqu&eacute;."
+                tag: "Apprentissage à partir d'expériences vérifiées",
+                time: "Expérimentation",
+                body: "Chaîne de collecte de tentatives de preuve vérifiées par Lean, préparation des données, entraînement LoRA apparié et évaluation sur de nouveaux problèmes. Les expériences séparent les effets du retour et de la mémoire des mises à jour du modèle, et comparent historiques de corrections et preuves réussies. Le premier pilote n'a pas établi de gain fiable hors entraînement."
               },
               {
                 name: "Mensura",
-                tag: "Mesure comparative &agrave; erreur contr&ocirc;l&eacute;e",
-                time: "Actif &middot; Priv&eacute;",
-                body: "D&eacute;veloppement d&rsquo;une mesure comparative attentive aux affirmations par deux couches coupl&eacute;es&nbsp;: acquisition adaptative des preuves et inversion de l&rsquo;exp&eacute;rience vers la qualit&eacute; des t&acirc;ches ou la structure latente. Mensura ne vise que des sorties soutenables &mdash; relations, ordres partiels, ensembles de rangs, r&eacute;gions d&rsquo;identification, d&eacute;cisions ou abstention &mdash; en conservant l&rsquo;historique complet."
+                tag: "Mesure par comparaisons bruitées",
+                time: "Théorie et banc d'essai",
+                body: "Sélection séquentielle de comparaisons et inférence d'ordres partiels et d'intervalles de rang. Les résultats majeurs portent sur les régions de confiance communes, le coût asymptotique d'acquisition et les conditions d'interprétation des comparaisons comme mesures d'attributs latents. Le banc d'essai comprend des expériences synthétiques et des réponses PISA."
               }
             ]
           },
@@ -534,7 +526,7 @@
             items: [
               {
                 name: "Doctorant (Ph.&nbsp;D.), g&eacute;nie de l&rsquo;information et des syst&egrave;mes",
-                detail: ["Universit&eacute; Concordia", "4,30 / 4,30", "Parcours acc&eacute;l&eacute;r&eacute; depuis les &eacute;tudes sup&eacute;rieures"],
+                detail: ["Universit&eacute; Concordia", "4,30 / 4,30", "Cours doctoraux terminés", "Parcours acc&eacute;l&eacute;r&eacute; depuis les &eacute;tudes sup&eacute;rieures"],
                 time: "2024&ndash;auj."
               },
               {
@@ -563,10 +555,10 @@
             title: "Projets de recherche",
             items: [
               {
-                name: "Telotia",
-                tag: "Cofondateur &middot; R-D pr&eacute;produit",
-                time: "En cours",
-                body: "D&eacute;veloppement d&rsquo;une validation affirmation-vers-preuve pour les processus qualit&eacute; r&eacute;glement&eacute;s. Le syst&egrave;me retourne soutien, contradiction ou absence avec re&ccedil;us pr&eacute;servant les sources et signale l&rsquo;incertitude &agrave; l&rsquo;expert; les d&eacute;monstrations actuelles servent la d&eacute;couverte produit, non des affirmations publiques de performance."
+                name: "Gauging-Psi",
+                tag: "Regroupement hiérarchique",
+                time: "Relecture en attente",
+                body: "Implémentation de partitions descendantes adaptatives selon des indices de séparation, mode, vallée et niveau; évaluation, rédaction et scripts de reproduction. Le manuscrit destiné à TPAMI attend une relecture et la clarification des questions d'intégrité de la recherche. Projet actuellement en pause."
               },
               {
                 name: "Principia",
@@ -576,9 +568,9 @@
               },
               {
                 name: "CONCIOUS",
-                tag: "Autonomie a&eacute;rienne fond&eacute;e sur les connaissances",
-                time: "Recherche active",
-                body: "Construction d&rsquo;une cha&icirc;ne de recherche reliant des contraintes POH/FAA cit&eacute;es et les affordances du simulateur &agrave; des moniteurs formels, des contr&ocirc;leurs script&eacute;s, des r&eacute;siduels appris et une &eacute;valuation entre mod&egrave;les de vol. Les tests de transfert n&eacute;gatifs d&eacute;terminent o&ugrave; l&rsquo;apprentissage m&eacute;rite sa place; les r&eacute;sultats actuels rel&egrave;vent de la simulation, non de la certification."
+                tag: "Connaissances aéronautiques et simulation",
+                time: "Rôle terminé le 13 août 2026",
+                body: "Conception de l'architecture et direction technique de l'équipe de Concordia : connaissances typées, moniteurs de logique temporelle, simulateur CUDA de Cessna 172 et évaluation avec JSBSim et X-Plane. Rapports sur le contrôle scripté et appris, les échecs de transfert et les évaluateurs. Rédaction et clarification de la propriété intellectuelle en attente."
               },
               {
                 name: "PISA Creative LLM",
@@ -589,7 +581,7 @@
               {
                 name: "Plateforme de la soci&eacute;t&eacute; et du congr&egrave;s SDPS",
                 tag: "Directeur TI b&eacute;n&eacute;vole",
-                time: "2025&ndash;auj.",
+                time: "2026-aujourd'hui",
                 body: "Construction et exploitation de la plateforme de la soci&eacute;t&eacute; et de SDPS 2026&nbsp;: soumissions, &eacute;valuation par les pairs, ateliers, inscriptions, paiements, re&ccedil;us, administration, patrimoine et archives de publications r&eacute;cup&eacute;r&eacute;es avec Astro, Bun et Cloudflare Workers/D1/R2."
               },
               {

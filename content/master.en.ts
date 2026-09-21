@@ -18,9 +18,9 @@ const en: CVDocument = {
   title: "Mohan Qiao CV",
   kicker: "Curriculum Vitae",
   name: "Mohan Qiao",
-  subtitle: "Machine Learning Researcher &middot; Epistemic Accumulation &middot; Auditable AI Systems",
+  subtitle: "Machine learning researcher &middot; Statistical inference &middot; Research software",
 
-  summary: "PhD researcher studying how fallible human and machine agents can contribute to <strong>cumulative, auditable, and defensible knowledge</strong>. I build controlled research instruments spanning verifier-grounded LLM reasoning, comparative measurement, certified locality, and exploratory clustering. B.Sc. Mathematics &amp; Computer Science (McGill); PhD student at Concordia through an accelerated pathway. Bilingual EN/FR &middot; Montr&eacute;al.",
+  summary: "I study how computational systems collect evidence and use it to draw reliable conclusions. My work covers proximity structure, shared statistical inference, noisy comparisons, and learning from verified reasoning. Mathematics and computer science background (McGill); PhD studies at Concordia through an accelerated pathway. <a href=\"./cv/academic/Mohan_Qiao_Academic_CV.pdf\">Detailed academic CV and research abstracts</a>.",
 
   sidebar: {
     logo: {
@@ -43,10 +43,6 @@ const en: CVDocument = {
       "Comparative Measurement",
       "Research Software Engineering"
     ],
-    quote: {
-      title: "Capability is not warrant",
-      text: "Building AI agents whose outputs you can audit, not merely trust."
-    }
   },
 
   pages: [
@@ -60,27 +56,27 @@ const en: CVDocument = {
           items: [
             {
               name: "Proximity Evidence Atlas",
-              tag: "Unsupervised Structure Recovery &middot; Proximity Evidence",
-              time: "Active &middot; Private",
-              body: "Developing an evidence atlas for proximity-based structure discovery without a preset number of groups or one forced partition. The system preserves competing local structures and permits non-decision when the evidence does not support a unique answer. Unpublished manuscript and implementation remain private during active development."
+              tag: "Multiscale proximity structure",
+              time: "Seeking applications",
+              body: "Developed a two-scale representation that records connected components across neighbourhood support and linkage scales. It retains crossing groupings that a single hierarchy can lose; application-specific readers select groupings or actions. The theory and implementation are developed. Current work seeks a useful advantage over strong simpler methods."
             },
             {
               name: "Measure of Tolerance (MoT)",
-              tag: "Data-Certified Locality",
-              time: "Active &middot; Private",
-              body: "Developing simultaneous, anytime-valid homogeneity certificates over points and regions, then testing whether downstream decisions can inherit explicit loss bounds and fallback. One bounded application showed safe work avoidance under its fixed contract; another route was rejected when a simpler substitute sufficed. Neither result implies operational time or resource savings."
+              tag: "Simultaneous inference and evidence reuse",
+              time: "Theoretical preprint prepared",
+              body: "Developed local confidence fields and loss-transfer arguments for sharing observations across related decisions with joint guarantees. Implementations account for numerical error and provide fallback outcomes. Application work asks whether a complete model-error audit can cost less than strong methods using the same observations."
             },
             {
               name: "Probatio",
-              tag: "Epistemic Accumulation &middot; Verifier-Grounded LLM Research",
-              time: "Qualification &middot; Private",
-              body: "Designed a controlled instrument for measuring the <strong>organization&ndash;generation boundary</strong>: one fixed open-weight model works alone or inside a deterministic research organization under matched evidence and resource budgets. Lean&nbsp;4 provides cold kernel checks; sealed targets, retained trajectories, failed attempts, and narrow claim levels keep correctness distinct from novelty or informal fidelity. No performance lift is claimed yet."
+              tag: "Learning from verified experience",
+              time: "Experiments",
+              body: "Built a pipeline for collecting Lean-checked proof attempts, preparing training data, running matched LoRA experiments, and evaluating held-out problems. Experiments separate feedback and memory effects from weight updates and compare correction histories with successful endpoints. The first pilot did not establish a reliable held-out gain."
             },
             {
               name: "Mensura",
-              tag: "Error-Controlled Comparative Measurement",
-              time: "Active &middot; Private",
-              body: "Developing claim-aware comparative measurement through two coupled layers: adaptive evidence acquisition and inversion from completed comparison experiments to task quality or latent structure. Mensura seeks only supportable outputs &mdash; pair relations, partial orders, rank sets, identification regions, decisions, or abstention &mdash; while retaining the complete comparison history."
+              tag: "Measurement from noisy comparisons",
+              time: "Theory and working testbed",
+              body: "Developing sequential comparison selection and inference for partial orders and rank intervals. Major results address shared confidence regions, asymptotic acquisition cost, and conditions for interpreting response comparisons as latent-attribute measurements. The testbed includes synthetic experiments and PISA creative-thinking responses."
             }
           ]
         },
@@ -90,7 +86,7 @@ const en: CVDocument = {
           items: [
             {
               name: "Ph.D. Student, Information &amp; Systems Engineering",
-              detail: ["Concordia University", "4.30 / 4.30", "Accelerated pathway from graduate studies"],
+              detail: ["Concordia University", "4.30 / 4.30", "Coursework completed", "Accelerated pathway from graduate studies"],
               time: "2024&ndash;Present"
             },
             {
@@ -121,10 +117,10 @@ const en: CVDocument = {
           title: "Research Projects",
           items: [
             {
-              name: "Telotia",
-              tag: "Co-Founder &middot; Pre-Product R&amp;D",
-              time: "Ongoing",
-              body: "Developing claim-to-evidence validation for regulated quality work. The system decomposes reports into reviewable claims, returns support, contradiction, or absence with source-preserved receipts, and flags uncertainty for expert review; current demonstrations support product discovery, not public performance claims or replacement of domain sign-off."
+              name: "Gauging-Psi",
+              tag: "Hierarchical clustering",
+              time: "Draft review pending",
+              body: "Implemented adaptive top-down partitioning using gap, mode, valley, and level cues; completed evaluation, manuscript preparation, and reproducibility scripts. The TPAMI-targeted draft awaits review and research-integrity clearance. This project is currently paused."
             },
             {
               name: "Principia",
@@ -134,9 +130,9 @@ const en: CVDocument = {
             },
             {
               name: "CONCIOUS",
-              tag: "Knowledge-Grounded Flight Autonomy",
-              time: "Active research",
-              body: "Built a public-knowledge-to-autonomy research stack connecting page-cited POH/FAA constraints and simulator affordances to formal monitors, scripted controllers, learned residuals, and cross-FDM evaluation. Negative transfer tests determine where learning earns a role; all current evidence is simulator research, not certification or operational flight material."
+              tag: "Aviation knowledge and simulation",
+              time: "Role ended August 13, 2026",
+              body: "Designed the architecture and led the Concordia team's technical work: typed aviation knowledge, temporal-logic monitors, a CUDA Cessna 172 surrogate, and evaluation across JSBSim and X-Plane. Reports examine scripted and learned control, transfer failures, and evaluator design. Paper writing and IP clearance remain pending."
             },
             {
               name: "PISA Creative LLM",
@@ -147,7 +143,7 @@ const en: CVDocument = {
             {
               name: "SDPS Society &amp; Conference Platform",
               tag: "Volunteer IT Director",
-              time: "2025&ndash;Present",
+              time: "2026-present",
               body: "Built and operate the Society and SDPS 2026 platform across submissions, peer review, workshop portals, registration, payments, receipts, administration, people and heritage content, and recovered publication archives using Astro, Bun, and Cloudflare Workers/D1/R2."
             },
             {

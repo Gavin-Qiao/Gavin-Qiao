@@ -16,9 +16,9 @@ const fr: CVDocument = {
   title: "CV de Mohan Qiao",
   kicker: "Curriculum Vitae",
   name: "Mohan Qiao",
-  subtitle: "Chercheur en apprentissage automatique &middot; Accumulation &eacute;pist&eacute;mique &middot; IA auditable",
+  subtitle: "Chercheur en apprentissage automatique &middot; Inférence statistique &middot; Logiciels de recherche",
 
-  summary: "Doctorant &eacute;tudiant comment des agents humains et artificiels faillibles peuvent contribuer &agrave; un <strong>savoir cumulatif, auditable et d&eacute;fendable</strong>. Je con&ccedil;ois des instruments de recherche contr&ocirc;l&eacute;s pour le raisonnement LLM v&eacute;rifi&eacute;, la mesure comparative, la localit&eacute; certifi&eacute;e et le regroupement exploratoire. B.&nbsp;Sc. en math&eacute;matiques et informatique (McGill); doctorant &agrave; Concordia par un parcours acc&eacute;l&eacute;r&eacute;. Bilingue FR/EN &middot; Montr&eacute;al.",
+  summary: "J'étudie comment les systèmes informatiques recueillent des données et les utilisent pour tirer des conclusions fiables : structures de proximité, inférence partagée, comparaisons bruitées et apprentissage à partir de raisonnements vérifiés. Formation en mathématiques et informatique (McGill); doctorat à Concordia par un parcours accéléré. <a href=\"./cv/academic/Mohan_Qiao_Academic_CV.pdf\">CV universitaire détaillé et résumés de recherche, en anglais</a>.",
 
   sidebar: {
     logo: {
@@ -41,10 +41,6 @@ const fr: CVDocument = {
       "Mesure comparative",
       "G&eacute;nie logiciel de recherche"
     ],
-    quote: {
-      title: "La capacit&eacute; n&rsquo;est pas une garantie",
-      text: "Des agents d&rsquo;IA dont on audite les r&eacute;sultats au lieu de simplement s&rsquo;y fier."
-    }
   },
 
   pages: [
@@ -58,27 +54,27 @@ const fr: CVDocument = {
           items: [
             {
               name: "Proximity Evidence Atlas",
-              tag: "D&eacute;couverte non supervis&eacute;e de structure &middot; Preuves de proximit&eacute;",
-              time: "Actif &middot; Priv&eacute;",
-              body: "D&eacute;veloppement d&rsquo;un atlas de preuves pour d&eacute;couvrir une structure de proximit&eacute; sans fixer le nombre de groupes ni imposer une partition unique. Le syst&egrave;me conserve les structures locales concurrentes et permet la non-d&eacute;cision lorsque les preuves ne d&eacute;signent pas une r&eacute;ponse unique. Manuscrit et impl&eacute;mentation non publi&eacute;s pendant le d&eacute;veloppement."
+              tag: "Structure de proximité multi-échelle",
+              time: "Recherche d'applications",
+              body: "Représentation à deux échelles des composantes connexes selon le soutien local et la liaison entre observations. Elle conserve des regroupements croisés qu'une hiérarchie unique peut perdre; des règles propres à l'application choisissent un regroupement ou une action. Théorie et implémentation développées; avantage pratique sur les méthodes plus simples encore à établir."
             },
             {
               name: "Mesure de tol&eacute;rance (MoT)",
-              tag: "Localit&eacute; certifi&eacute;e par les donn&eacute;es",
-              time: "Actif &middot; Priv&eacute;",
-              body: "D&eacute;veloppement de certificats simultan&eacute;s et valides &agrave; tout instant d&rsquo;homog&eacute;n&eacute;it&eacute; sur les points et r&eacute;gions, puis test de d&eacute;cisions h&eacute;ritant d&rsquo;une borne de perte et d&rsquo;un repli explicites. Une application born&eacute;e a permis d&rsquo;&eacute;viter du travail sous contrat fixe; une autre piste a &eacute;t&eacute; rejet&eacute;e lorsqu&rsquo;un substitut plus simple suffisait."
+              tag: "Inférence simultanée et réutilisation des observations",
+              time: "Prépublication théorique préparée",
+              body: "Champs de confiance locaux et arguments de transfert de perte permettant de partager les observations entre décisions avec garanties conjointes. Les implémentations traitent l'erreur numérique et les solutions de repli. L'application actuelle examine le coût d'un audit complet des erreurs de modèles face à des méthodes disposant des mêmes observations."
             },
             {
               name: "Probatio",
-              tag: "Accumulation &eacute;pist&eacute;mique &middot; Recherche LLM v&eacute;rifi&eacute;e",
-              time: "Qualification &middot; Priv&eacute;",
-              body: "Conception d&rsquo;un instrument contr&ocirc;l&eacute; pour mesurer la <strong>fronti&egrave;re entre organisation et g&eacute;n&eacute;ration</strong>&nbsp;: un m&ecirc;me mod&egrave;le ouvert fixe travaille seul ou dans une organisation de recherche d&eacute;terministe, &agrave; preuves et budgets appari&eacute;s. Les v&eacute;rifications &agrave; froid de Lean&nbsp;4, les cibles scell&eacute;es, les trajectoires conserv&eacute;es et les niveaux d&rsquo;affirmation distinguent correction formelle, nouveaut&eacute; et fid&eacute;lit&eacute; informelle. Aucun gain de performance n&rsquo;est encore revendiqu&eacute;."
+              tag: "Apprentissage à partir d'expériences vérifiées",
+              time: "Expérimentation",
+              body: "Chaîne de collecte de tentatives de preuve vérifiées par Lean, préparation des données, entraînement LoRA apparié et évaluation sur de nouveaux problèmes. Les expériences séparent les effets du retour et de la mémoire des mises à jour du modèle, et comparent historiques de corrections et preuves réussies. Le premier pilote n'a pas établi de gain fiable hors entraînement."
             },
             {
               name: "Mensura",
-              tag: "Mesure comparative &agrave; erreur contr&ocirc;l&eacute;e",
-              time: "Actif &middot; Priv&eacute;",
-              body: "D&eacute;veloppement d&rsquo;une mesure comparative attentive aux affirmations par deux couches coupl&eacute;es&nbsp;: acquisition adaptative des preuves et inversion de l&rsquo;exp&eacute;rience vers la qualit&eacute; des t&acirc;ches ou la structure latente. Mensura ne vise que des sorties soutenables &mdash; relations, ordres partiels, ensembles de rangs, r&eacute;gions d&rsquo;identification, d&eacute;cisions ou abstention &mdash; en conservant l&rsquo;historique complet."
+              tag: "Mesure par comparaisons bruitées",
+              time: "Théorie et banc d'essai",
+              body: "Sélection séquentielle de comparaisons et inférence d'ordres partiels et d'intervalles de rang. Les résultats majeurs portent sur les régions de confiance communes, le coût asymptotique d'acquisition et les conditions d'interprétation des comparaisons comme mesures d'attributs latents. Le banc d'essai comprend des expériences synthétiques et des réponses PISA."
             }
           ]
         },
@@ -88,7 +84,7 @@ const fr: CVDocument = {
           items: [
             {
               name: "Doctorant (Ph.&nbsp;D.), g&eacute;nie de l&rsquo;information et des syst&egrave;mes",
-              detail: ["Universit&eacute; Concordia", "4,30 / 4,30", "Parcours acc&eacute;l&eacute;r&eacute; depuis les &eacute;tudes sup&eacute;rieures"],
+              detail: ["Universit&eacute; Concordia", "4,30 / 4,30", "Cours doctoraux terminés", "Parcours acc&eacute;l&eacute;r&eacute; depuis les &eacute;tudes sup&eacute;rieures"],
               time: "2024&ndash;auj."
             },
             {
@@ -119,10 +115,10 @@ const fr: CVDocument = {
           title: "Projets de recherche",
           items: [
             {
-              name: "Telotia",
-              tag: "Cofondateur &middot; R-D pr&eacute;produit",
-              time: "En cours",
-              body: "D&eacute;veloppement d&rsquo;une validation affirmation-vers-preuve pour les processus qualit&eacute; r&eacute;glement&eacute;s. Le syst&egrave;me retourne soutien, contradiction ou absence avec re&ccedil;us pr&eacute;servant les sources et signale l&rsquo;incertitude &agrave; l&rsquo;expert; les d&eacute;monstrations actuelles servent la d&eacute;couverte produit, non des affirmations publiques de performance."
+              name: "Gauging-Psi",
+              tag: "Regroupement hiérarchique",
+              time: "Relecture en attente",
+              body: "Implémentation de partitions descendantes adaptatives selon des indices de séparation, mode, vallée et niveau; évaluation, rédaction et scripts de reproduction. Le manuscrit destiné à TPAMI attend une relecture et la clarification des questions d'intégrité de la recherche. Projet actuellement en pause."
             },
             {
               name: "Principia",
@@ -132,9 +128,9 @@ const fr: CVDocument = {
             },
             {
               name: "CONCIOUS",
-              tag: "Autonomie a&eacute;rienne fond&eacute;e sur les connaissances",
-              time: "Recherche active",
-              body: "Construction d&rsquo;une cha&icirc;ne de recherche reliant des contraintes POH/FAA cit&eacute;es et les affordances du simulateur &agrave; des moniteurs formels, des contr&ocirc;leurs script&eacute;s, des r&eacute;siduels appris et une &eacute;valuation entre mod&egrave;les de vol. Les tests de transfert n&eacute;gatifs d&eacute;terminent o&ugrave; l&rsquo;apprentissage m&eacute;rite sa place; les r&eacute;sultats actuels rel&egrave;vent de la simulation, non de la certification."
+              tag: "Connaissances aéronautiques et simulation",
+              time: "Rôle terminé le 13 août 2026",
+              body: "Conception de l'architecture et direction technique de l'équipe de Concordia : connaissances typées, moniteurs de logique temporelle, simulateur CUDA de Cessna 172 et évaluation avec JSBSim et X-Plane. Rapports sur le contrôle scripté et appris, les échecs de transfert et les évaluateurs. Rédaction et clarification de la propriété intellectuelle en attente."
             },
             {
               name: "PISA Creative LLM",
@@ -145,7 +141,7 @@ const fr: CVDocument = {
             {
               name: "Plateforme de la soci&eacute;t&eacute; et du congr&egrave;s SDPS",
               tag: "Directeur TI b&eacute;n&eacute;vole",
-              time: "2025&ndash;auj.",
+              time: "2026-aujourd'hui",
               body: "Construction et exploitation de la plateforme de la soci&eacute;t&eacute; et de SDPS 2026&nbsp;: soumissions, &eacute;valuation par les pairs, ateliers, inscriptions, paiements, re&ccedil;us, administration, patrimoine et archives de publications r&eacute;cup&eacute;r&eacute;es avec Astro, Bun et Cloudflare Workers/D1/R2."
             },
             {
