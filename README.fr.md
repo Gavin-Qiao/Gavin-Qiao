@@ -1,84 +1,66 @@
 <!-- Profil GitHub de Gavin-Qiao (Mohan Qiao). English: README.md -->
 
-<div align="center">
-  <img src="./assets/banners/neo-01-grid.gif" alt="Composition néoplasticiste animée portant le nom de Mohan Qiao" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-fr-dark.svg">
+  <img alt="Mohan Qiao. J'étudie comment les systèmes informatiques recueillent des données et quand elles justifient leurs conclusions. Recherche : mesure comparative et inférence. Ingénierie : logiciels de recherche et outils d'agents. Montréal : doctorat, Université Concordia." src="./assets/profile/hero-fr-light.svg" width="100%">
+</picture>
 
-### Chercheur en apprentissage automatique et ingénieur de recherche
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-282D32?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohan-qiao)
+[![SDPS](https://img.shields.io/badge/sdpsnet.org-282D32?style=flat-square&logo=cloudflare&logoColor=white)](https://sdpsnet.org)
+[![Courriel](https://img.shields.io/badge/courriel-282D32?style=flat-square&logo=gmail&logoColor=white)](mailto:mohan.qiao@mail.concordia.ca)
 
-**Inférence statistique · mesure comparative · systèmes d'apprentissage automatique**
+[Recherche](#recherche) · [Ingénierie](#ingénierie) · [CV universitaire (PDF, anglais)](./cv/academic/Mohan_Qiao_Academic_CV.pdf) · [English](./README.md)
 
-J'étudie comment les systèmes informatiques recueillent des données et les utilisent pour tirer des conclusions fiables.
+> [!NOTE]
+> Prix 2026 : premier prix au symposium doctoral de la SDPS, et Outstanding Service Award de la SDPS pour le soutien informatique.
 
-Doctorant en génie de l'information et des systèmes à l'Université Concordia.<br>
-Formation en mathématiques et informatique · Montréal · bilingue FR / EN.
+## Recherche
 
-[CV universitaire (PDF, anglais)](./cv/academic/Mohan_Qiao_Academic_CV.pdf) · [Résumés de recherche (anglais)](./cv/academic/cv.md) · [English](./README.md)
+Je développe les mathématiques et les logiciels de recherche ensemble, autour d'une question : quand
+les données qu'un système a recueillies justifient-elles la conclusion qu'il en tire? Une grande
+partie de ces travaux n'est pas encore publiée. Le [CV universitaire](./cv/academic/cv.md) (en
+anglais) présente davantage les méthodes et les questions ouvertes.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E30613?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohan-qiao)
-[![SDPS](https://img.shields.io/badge/sdpsnet.org-0055A4?style=flat-square&logo=cloudflare&logoColor=white)](https://sdpsnet.org)
-[![Courriel](https://img.shields.io/badge/courriel-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:mohan.qiao@mail.concordia.ca)
-[![Compilation du CV](https://github.com/Gavin-Qiao/Gavin-Qiao/actions/workflows/ci.yml/badge.svg)](https://github.com/Gavin-Qiao/Gavin-Qiao/actions/workflows/ci.yml)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/research-fr-dark.svg">
+  <img alt="Quatre axes de recherche. Mensura, en vedette : classements certifiés à partir de comparaisons bruitées; ce qu'un historique de comparaisons justifie déjà, quelles comparaisons recueillir ensuite et ce qu'aucune quantité de données ne peut identifier; théorie avancée et premier article en préparation. MoT, mesure de tolérance : des garanties honnêtes pour simplifier une tâche; prépublication prête et méthodes de comparaison pour Mensura. Atlas, preuves de proximité : une structure interprétable en grande dimension; validation appliquée en préparation. Probatio, raisonnement vérifié : ce que l'organisation apporte aux preuves vérifiées; chaîne expérimentale en marche, bénéfice pas encore établi." src="./assets/profile/research-fr-light.svg" width="100%">
+</picture>
 
-</div>
-
-> Prix 2026 : premier prix au symposium doctoral SDPS; Outstanding Service Award de la SDPS pour le soutien informatique.
-
-## Recherche en cours
-
-Je développe les modèles mathématiques et les logiciels de recherche ensemble. Mes projets portent sur la représentation des structures, la réutilisation des observations, le choix des comparaisons et l'apprentissage à partir de raisonnements vérifiés. Une grande partie de ces travaux n'est pas encore publiée. Le [CV universitaire](./cv/academic/cv.md) présente les méthodes, résultats et questions ouvertes en détail.
-
-| Projet | Question | État actuel |
+| Projet | Question | En cours |
 | --- | --- | --- |
-| [Atlas](./cv/academic/cv.md#atlas-multiscale-proximity-evidence) | Quelles structures de proximité conserver avant de choisir un regroupement ou une action? | Théorie et implémentation développées; recherche d'applications apportant un avantage sur les méthodes plus simples |
-| [Mesure de tolérance (MoT)](./cv/academic/cv.md#measure-of-tolerance-mot-simultaneous-inference-and-evidence-reuse) | Quand les mêmes observations justifient-elles plusieurs décisions locales avec une garantie statistique conjointe? | Prépublication théorique préparée; développement d'une application à l'audit des erreurs de modèles |
-| [Mensura](./cv/academic/cv.md#mensura-comparison-efficient-measurement-under-noisy-judgments) | Quelles comparaisons bruitées recueillir et quels classements ou mesures permettent-elles? | Développement théorique, résultats majeurs et banc d'essai opérationnel |
-| [Probatio](./cv/academic/cv.md#probatio-learning-from-verified-computational-experience) | Le retour d'un vérificateur et l'expérience des tentatives précédentes améliorent-ils la résolution de nouveaux problèmes? | Chaîne expérimentale implémentée; bénéfice sur les problèmes tenus à l'écart encore à établir |
+| [**Mensura**](./cv/academic/cv.md#mensura-comparison-efficient-measurement-under-noisy-judgments) | Quelles comparaisons bruitées recueillir, et quels classements, ordres partiels ou mesures justifient-elles? | Théorie avancée; un premier article est en préparation |
+| [Mesure de tolérance (MoT)](./cv/academic/cv.md#measure-of-tolerance-mot-simultaneous-inference-and-evidence-reuse) | Quand des données partagées et payées justifient-elles de simplifier une tâche, avec une garantie honnête? | Prépublication prête; fournit des méthodes de comparaison à Mensura |
+| [Atlas](./cv/academic/cv.md#atlas-multiscale-proximity-evidence) | Quelles structures de proximité conserver avant d'agir sur des données de grande dimension? | Théorie et logiciel en place; validation appliquée en préparation |
+| [Probatio](./cv/academic/cv.md#probatio-learning-from-verified-computational-experience) | Que peuvent apporter la mémoire, la décomposition et la vérification à un modèle fixe en preuve vérifiée par machine? | Chaîne expérimentale en marche; bénéfice pas encore établi |
 
-### Autres travaux de recherche
+<details>
+<summary><strong>Autres travaux de recherche</strong></summary>
 
-- [Gauging-Psi](./cv/academic/cv.md#gauging-psi-hierarchical-clustering-manuscript) : regroupement hiérarchique avec décisions de partition adaptatives. Projet en pause; manuscrit destiné à TPAMI en attente de relecture et de clarification des questions d'intégrité de la recherche.
-- [CONCIOUS](./cv/academic/cv.md#concious-source-grounded-aviation-knowledge-and-simulation) : extraction et représentation typée de connaissances aéronautiques, simulation de vol CUDA et évaluation avec JSBSim et X-Plane. J'ai conçu l'architecture et dirigé le travail technique de l'équipe de Concordia jusqu'en août 2026. La rédaction et la clarification des droits de propriété intellectuelle restent en attente.
-- Évaluation de la pensée créative PISA : collaboration avec le Pr Ricardo Primi pour comparer les jugements de LLM aux évaluations humaines selon des méthodes comparative, holistique et critériée.
+- [Gauging-Psi](./cv/academic/cv.md#gauging-psi-hierarchical-clustering-manuscript) : regroupement hiérarchique avec décisions de partition adaptatives. Un manuscrit, actuellement en pause.
+- [CONCIOUS](./cv/academic/cv.md#concious-source-grounded-aviation-knowledge-and-simulation) : connaissances aéronautiques fondées sur les sources et simulation de vol. J'ai conçu l'architecture et dirigé le travail technique de l'équipe de Concordia jusqu'en août 2026.
+- Évaluation de la pensée créative PISA, avec le Pr Ricardo Primi : comparaison des jugements de LLM aux évaluations humaines.
 
-## Ingénierie et engagement
+</details>
 
-### [SDPS](https://sdpsnet.org) : infrastructure de société savante et de congrès
+## Ingénierie
 
-Astro · TypeScript · Bun · Cloudflare Workers / D1 / R2 · paiements · courriel transactionnel
-
-J'ai construit et je maintiens la plateforme de la Society for Design and Process Science et son [système de congrès SDPS 2026](https://2026.sdpsnet.org). Ils gèrent les soumissions, l'évaluation par les pairs, les ateliers, les inscriptions, les paiements, les adhésions et l'administration. J'ai également récupéré les archives de publications et je maintiens l'infrastructure. Les sites sont publics; le code opérationnel reste privé.
-
-Ce travail a reçu le Outstanding Service Award 2026 de la SDPS pour le soutien informatique.
-
-### [vserve](https://github.com/Gavin-Qiao/vserve) : exploitation locale de l'inférence LLM
-
-Python · uv · vLLM · llama.cpp · CUDA · systemd
-
-Une interface en ligne de commande pour l'inférence sur postes GPU : recherche de modèles, réglage selon la VRAM, choix du moteur et des analyseurs d'outils, profils réutilisables, contrôles d'état, bancs d'essai et diagnostic des services.
-
-[Code](https://github.com/Gavin-Qiao/vserve) · [Commandes](https://github.com/Gavin-Qiao/vserve#commands) · [Versions](https://github.com/Gavin-Qiao/vserve/releases)
-
-### [Expresso Calib](https://github.com/Gavin-Qiao/expresso-calib) : étalonnage multicaméra pour la robotique
-
-Python · FastAPI · OpenCV · WebSocket · Swift · interface web
-
-Une console locale d'étalonnage ChaRuCo avec accumulateurs indépendants, sélection automatique de la caméra, contrôles RMS adaptés à la résolution, conservation des images retenues, générateur de cible pour iPad et passerelle caméra native pour macOS.
-
-[Code](https://github.com/Gavin-Qiao/expresso-calib) · [Modèle de confiance](https://github.com/Gavin-Qiao/expresso-calib#trust-model)
-
-Mes autres travaux publics comprennent [Concordia Style](https://github.com/Gavin-Qiao/concordia-style), un système de design typé avec React et Tailwind.
+| | Description | Technologies |
+| --- | --- | --- |
+| [**SDPS**](https://sdpsnet.org) | La plateforme de la Society for Design and Process Science et son [système de congrès](https://2026.sdpsnet.org) : soumissions, évaluation, inscriptions, paiements et adhésions. Outstanding Service Award 2026. | Astro · TypeScript · Bun · Cloudflare |
+| [**vserve**](https://github.com/Gavin-Qiao/vserve) | Inférence LLM locale sur postes GPU : recherche de modèles, réglage selon la VRAM, contrôles d'état et bancs d'essai. | Python · vLLM · llama.cpp · CUDA |
+| [**Expresso Calib**](https://github.com/Gavin-Qiao/expresso-calib) | Étalonnage multicaméra ChaRuCo pour la robotique, avec console web et passerelle caméra native pour macOS. | Python · OpenCV · FastAPI · Swift |
+| [**Concordia Style**](https://github.com/Gavin-Qiao/concordia-style) | Un système de design typé. | React · Tailwind · TypeScript |
+| **Organon** | Mémoire de recherche, rédaction universitaire et registre partagé d'une machine pour les agents de Claude Code et Codex. Privé. | TypeScript · Bun |
 
 ## CV sous forme de code
 
-Le [CV universitaire actuel](./cv/academic/Mohan_Qiao_Academic_CV.pdf) dispose d'une [source Markdown](./cv/academic/cv.md) et d'une [compilation LaTeX](./cv/academic/README.md). Les liens internes fonctionnent dans les deux formats. Ce document détaillé est en anglais.
-
-Le dépôt contient aussi des CV condensés en anglais et en français pour navigateur, avec contenu typé et feuille de style commune. La CI vérifie les types, les liens et le fichier JavaScript généré.
+Le [CV universitaire](./cv/academic/Mohan_Qiao_Academic_CV.pdf) est compilé à partir d'une
+[source Markdown](./cv/academic/cv.md) avec une [compilation LaTeX](./cv/academic/README.md). Ce
+document détaillé est en anglais. Le dépôt contient aussi des CV condensés en anglais et en français
+pour navigateur, avec contenu typé et feuille de style commune.
 
 ```bash
-bun install
-bun run check
-bun run build
-bun run dev
+bun install && bun run check && bun run build
 ```
 
 ## Parcours
@@ -91,13 +73,5 @@ bun run dev
 > *Il est toujours, partout et pour quiconque, un tort de croire quoi que ce soit sur la base d'une preuve insuffisante.*<br>
 > W. K. Clifford, *The Ethics of Belief* (1877)
 
-<div align="center">
-
-Ouvert aux postes en ingénierie de recherche et en ML appliqué, ainsi qu'aux collaborations de recherche.
-
-[CV](./cv/academic/Mohan_Qiao_Academic_CV.pdf) · [LinkedIn](https://linkedin.com/in/mohan-qiao) · [Courriel](mailto:mohan.qiao@mail.concordia.ca) · [GitHub](https://github.com/Gavin-Qiao) · [English](./README.md)
-
-<br/>
-<img src="./assets/banners/neo-01-footer.gif" alt="Pied de page néoplasticiste animé" width="100%" />
-
-</div>
+Ouvert aux postes en ingénierie de recherche et en ML appliqué, ainsi qu'aux collaborations de recherche :
+[CV](./cv/academic/Mohan_Qiao_Academic_CV.pdf) · [LinkedIn](https://linkedin.com/in/mohan-qiao) · [Courriel](mailto:mohan.qiao@mail.concordia.ca) · [English](./README.md)

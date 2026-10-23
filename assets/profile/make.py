@@ -1,0 +1,226 @@
+"""Profile art: the hero and the research map, in English and French, each in a light and a dark
+theme, as plain SVG that GitHub shows through <picture>.
+
+Neutral grounds, graphite text, one teal point per view, Outfit for titles and Inter for text,
+1px borders and no shadows. GitHub shows an SVG as an image, which cannot fetch fonts, so each
+file embeds subsets of Outfit and Inter (SIL Open Font License 1.1) holding only the glyphs it
+shows. Font timestamps are kept, so unchanged art regenerates to identical bytes.
+
+usage: python assets/profile/make.py <fonts-dir>
+       (<fonts-dir> holds Outfit-latin-wght-normal.woff2 and Inter-latin-wght-normal.woff2;
+        needs Python with fontTools and brotli)
+"""
+import base64, io, os, sys
+from fontTools.ttLib import TTFont
+from fontTools import subset
+from fontTools.varLib import instancer
+
+FONTS = sys.argv[1]
+OUT = os.path.dirname(os.path.abspath(__file__))
+SRC = {"Outfit": os.path.join(FONTS, "Outfit-latin-wght-normal.woff2"), "Inter": os.path.join(FONTS, "Inter-latin-wght-normal.woff2")}
+THEMES = {
+    "light": dict(bg_soft="#F8FAF9", surface="#FFFFFF", subtle="#F1F5F4", border="#DEE6E4", strong="#7A8784",
+                  text="#282D32", text2="#617075", teal="#00545A"),
+    "dark": dict(bg_soft="#192125", surface="#20292C", subtle="#283236", border="#374246", strong="#77857F",
+                 text="#F7F9F8", text2="#BCC6C5", teal="#5BBDB7"),
+}
+W = 980
+_fonts, _bytes, OVERFLOW = {}, {}, []
+
+
+def font(family, weight):
+    if (family, weight) not in _fonts:
+        f = instancer.instantiateVariableFont(TTFont(SRC[family], recalcTimestamp=False), {"wght": weight})
+        f.recalcTimestamp = False
+        buf = io.BytesIO()
+        f.save(buf)
+        _fonts[family, weight], _bytes[family, weight] = f, buf.getvalue()
+    return _fonts[family, weight]
+
+
+def width(s, family="Inter", weight=400, size=14, tracking=0.0):
+    f = font(family, weight)
+    cmap, hmtx, upm = f.getBestCmap(), f["hmtx"], f["head"].unitsPerEm
+    return sum(hmtx[cmap.get(ord(ch), cmap[ord("?")])][0] for ch in s) * size / upm + tracking * size * max(len(s) - 1, 0)
+
+
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+class Art:
+    def __init__(self, name, theme, h, title, desc):
+        self.name, self.h, self.title, self.desc, self.c = name, h, title, desc, THEMES[theme]
+        self.used, self.parts, self.css = {}, [], []
+
+    def text(self, x, y, s, family="Inter", weight=400, size=14, fill=None, anchor="start", tracking=0.0, maxw=None):
+        self.used.setdefault((family, weight), set()).update(s)
+        if maxw is not None and width(s, family, weight, size, tracking) > maxw + 0.5:
+            OVERFLOW.append(f"{self.name}: '{s}' {width(s, family, weight, size, tracking):.0f}px > {maxw:.0f}px")
+        attrs = (f' text-anchor="{anchor}"' if anchor != "start" else "") + (f' letter-spacing="{tracking}em"' if tracking else "")
+        cls = "d" if family == "Outfit" else "s"
+        self.parts.append(f'<text class="{cls}" x="{x:g}" y="{y:g}" font-size="{size}" font-weight="{weight}" fill="{fill or self.c["text"]}"{attrs}>{esc(s)}</text>')
+
+    def raw(self, s):
+        self.parts.append(s)
+
+    def plate(self):
+        self.raw(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{self.h - 1}" rx="16" fill="{self.c["bg_soft"]}" stroke="{self.c["border"]}"/>')
+
+    def card(self, x, y, w, h):
+        self.raw(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{self.c["surface"]}" stroke="{self.c["border"]}"/>')
+
+    def point(self, x, y, r=4.5, cls=""):
+        k = f' class="{cls}"' if cls else ""
+        self.raw(f'<circle{k} cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{self.c["teal"]}"/>')
+
+    def faces(self):
+        out = []
+        for (family, weight), chars in sorted(self.used.items()):
+            font(family, weight)
+            f = TTFont(io.BytesIO(_bytes[family, weight]), recalcTimestamp=False)
+            opts = subset.Options()
+            opts.flavor = "woff2"
+            opts.layout_features = ["kern", "liga", "calt", "cv11", "tnum"]
+            sub = subset.Subsetter(opts)
+            sub.populate(text="".join(sorted(chars | {" "})))
+            sub.subset(f)
+            buf = io.BytesIO()
+            f.flavor = "woff2"
+            f.save(buf)
+            out.append(f"@font-face {{ font-family: '{family} Art'; font-weight: {weight}; src: url(data:font/woff2;base64,{base64.b64encode(buf.getvalue()).decode()}) format('woff2'); }}")
+        return "\n      ".join(out)
+
+    def svg(self):
+        c = self.c
+        css = "\n      ".join(self.css)
+        body = "\n  ".join(self.parts)
+        return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {self.h}" width="{W}" height="{self.h}" role="img" aria-labelledby="t d">
+  <title id="t">{esc(self.title)}</title>
+  <desc id="d">{esc(self.desc)}</desc>
+  <!-- Generated by make.py. Fonts: Outfit and Inter, SIL Open Font License 1.1, subset to the glyphs shown. -->
+  <defs>
+    <style>
+      {self.faces()}
+      .d {{ font-family: 'Outfit Art', 'Helvetica Neue', Arial, sans-serif; }}
+      .s {{ font-family: 'Inter Art', 'Helvetica Neue', Arial, sans-serif; font-feature-settings: "cv11" 1; }}
+      .ln {{ fill: none; stroke: {c['strong']}; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }}
+      {css}
+    </style>
+  </defs>
+  {body}
+</svg>
+'''
+
+
+# ------------------------------------------------------------------ text
+TEXT = {
+    "en": dict(
+        hero_lines=["I study how computational systems gather evidence", "and when it justifies the conclusion they draw."],
+        hero_rows=[("Research", "Comparative measurement and inference"), ("Engineering", "Research software and agent tooling"),
+                   ("Montréal", "PhD studies, Concordia University")],
+        hero_desc="Mohan Qiao. I study how computational systems gather evidence and when it justifies the conclusion they draw. Research: comparative measurement and inference. Engineering: research software and agent tooling. Montréal: PhD studies, Concordia University.",
+        mensura=("Mensura", "Certified rankings from noisy comparisons",
+                 ["What a comparison history already justifies, which", "comparisons to collect next, and what no amount", "of data can identify."],
+                 "rank sets: what the evidence can and cannot order", "Now", "Theory well advanced; a first paper is in preparation."),
+        others=[("MoT", "Measure of Tolerance", "Honest guarantees for simplifying a task", "Preprint prepared; supplies comparator methods to Mensura"),
+                ("Atlas", "Proximity evidence", "Interpretable structure in high-dimensional data", "Theory and software built; applied validation in preparation"),
+                ("Probatio", "Verified reasoning", "What organization adds to machine-checked proof", "Pipeline running; benefit not yet established")],
+        map_title="Current research",
+        map_desc="Four research lines. Mensura, featured: certified rankings from noisy comparisons; what a comparison history already justifies, which comparisons to collect next, and what no amount of data can identify; theory well advanced and a first paper in preparation. MoT, Measure of Tolerance: honest guarantees for simplifying a task; preprint prepared, and it supplies comparator methods to Mensura. Atlas, proximity evidence: interpretable structure in high-dimensional data; applied validation in preparation. Probatio, verified reasoning: what organization adds to machine-checked proof; pipeline running, benefit not yet established.",
+    ),
+    "fr": dict(
+        hero_lines=["J’étudie comment les systèmes informatiques recueillent", "des données et quand elles justifient leurs conclusions."],
+        hero_rows=[("Recherche", "Mesure comparative et inférence"), ("Ingénierie", "Logiciels de recherche et outils d’agents"),
+                   ("Montréal", "Doctorat, Université Concordia")],
+        hero_desc="Mohan Qiao. J’étudie comment les systèmes informatiques recueillent des données et quand elles justifient leurs conclusions. Recherche : mesure comparative et inférence. Ingénierie : logiciels de recherche et outils d’agents. Montréal : doctorat, Université Concordia.",
+        mensura=("Mensura", "Classements certifiés à partir de comparaisons bruitées",
+                 ["Ce qu’un historique de comparaisons justifie déjà,", "quelles comparaisons recueillir ensuite et ce", "qu’aucune quantité de données ne peut identifier."],
+                 "ensembles de rangs : ce que les données peuvent ordonner ou non", "En cours", "Théorie avancée; premier article en préparation."),
+        others=[("MoT", "Mesure de tolérance", "Des garanties honnêtes pour simplifier une tâche", "Prépublication prête; méthodes de comparaison pour Mensura"),
+                ("Atlas", "Preuves de proximité", "Une structure interprétable en grande dimension", "Théorie et logiciel en place; validation appliquée en préparation"),
+                ("Probatio", "Raisonnement vérifié", "Ce que l’organisation apporte aux preuves vérifiées", "Chaîne expérimentale en marche; bénéfice pas encore établi")],
+        map_title="Recherche en cours",
+        map_desc="Quatre axes de recherche. Mensura, en vedette : classements certifiés à partir de comparaisons bruitées; ce qu’un historique de comparaisons justifie déjà, quelles comparaisons recueillir ensuite et ce qu’aucune quantité de données ne peut identifier; théorie avancée et premier article en préparation. MoT, mesure de tolérance : des garanties honnêtes pour simplifier une tâche; prépublication prête et méthodes de comparaison pour Mensura. Atlas, preuves de proximité : une structure interprétable en grande dimension; validation appliquée en préparation. Probatio, raisonnement vérifié : ce que l’organisation apporte aux preuves vérifiées; chaîne expérimentale en marche, bénéfice pas encore établi.",
+    ),
+}
+
+
+def hero(lang, theme):
+    t = TEXT[lang]
+    a = Art(f"hero-{lang}", theme, 264, "Mohan Qiao", t["hero_desc"])
+    c = a.c
+    a.plate()
+    a.text(40, 98, "Mohan Qiao", "Outfit", 400, 64, tracking=-0.035, maxw=570)
+    for i, ln in enumerate(t["hero_lines"]):
+        a.text(42, 144 + i * 28, ln, size=18, fill=c["text2"], maxw=580)
+    base = 144 + len(t["hero_lines"]) * 28
+    a.raw(f'<path class="ln rule" pathLength="1" d="M43 {base - 6} V{base + 6} Q43 {base + 22} 59 {base + 22} H540"/>')
+    a.point(550, base + 22, cls="pt")
+    for i, (head, sub) in enumerate(t["hero_rows"]):
+        y = 74 + i * 64
+        a.text(650, y, head, "Outfit", 400, 24, tracking=-0.015, maxw=300)
+        a.text(650, y + 22, sub, size=14, fill=c["text2"], maxw=300)
+        if i < 2:
+            a.raw(f'<line x1="650" y1="{y + 38}" x2="950" y2="{y + 38}" stroke="{c["border"]}"/>')
+    a.css += [f".rule {{ stroke: {c['text']}; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 900ms cubic-bezier(0.2, 0, 0, 1) 200ms forwards; }}",
+              ".pt { opacity: 0; animation: arrive 240ms cubic-bezier(0.4, 0, 0.2, 1) 1050ms forwards; }",
+              "@keyframes draw { to { stroke-dashoffset: 0; } }", "@keyframes arrive { to { opacity: 1; } }",
+              "@media (prefers-reduced-motion: reduce) { .rule { animation: none; stroke-dashoffset: 0; } .pt { animation: none; opacity: 1; } }"]
+    return a
+
+
+def research_map(lang, theme):
+    t = TEXT[lang]
+    a = Art(f"research-{lang}", theme, 392, t["map_title"], t["map_desc"])
+    c = a.c
+    a.plate()
+    # Mensura, featured
+    name, strong, lines, caption, now_label, now = t["mensura"]
+    x, y, w, h = 24, 24, 428, 344
+    a.card(x, y, w, h)
+    a.text(x + 22, y + 46, name, "Outfit", 400, 30, tracking=-0.025)
+    a.point(x + 22 + width(name, "Outfit", 400, 30, -0.025) + 10, y + 26)
+    a.text(x + 22, y + 74, strong, weight=500, size=14, maxw=w - 44)
+    for i, ln in enumerate(lines):
+        a.text(x + 22, y + 100 + i * 20, ln, size=13.5, fill=c["text2"], maxw=w - 44)
+    # rank sets: three entities that the evidence cannot yet order among themselves, then two
+    ranks = [(1, 2), (1, 3), (2, 3), (4, 5), (4, 5)]
+    rx = lambda r: x + 60 + (r - 1) * 76
+    a.text(x + 22, y + 170, caption, size=12, fill=c["text2"], maxw=w - 44)
+    top = y + 190
+    for i, (lo, hi) in enumerate(ranks):
+        yy = top + i * 18
+        a.raw(f'<line x1="{rx(lo)}" y1="{yy}" x2="{rx(hi)}" y2="{yy}" stroke="{c["strong"]}" stroke-width="6" stroke-linecap="round" opacity="0.6"/>')
+    ax = top + 5 * 18
+    a.raw(f'<line x1="{rx(1) - 12}" y1="{ax}" x2="{rx(5) + 12}" y2="{ax}" stroke="{c["border"]}"/>')
+    for r in range(1, 6):
+        a.text(rx(r), ax + 16, str(r), size=11.5, fill=c["text2"], anchor="middle")
+    a.raw(f'<line x1="{(rx(3) + rx(4)) / 2}" y1="{top - 10}" x2="{(rx(3) + rx(4)) / 2}" y2="{ax}" stroke="{c["border"]}" stroke-dasharray="3 4"/>')
+    a.raw(f'<line x1="{x + 22}" y1="{y + h - 44}" x2="{x + w - 22}" y2="{y + h - 44}" stroke="{c["border"]}"/>')
+    a.text(x + 22, y + h - 18, now_label, weight=500, size=12.5)
+    a.text(x + 22 + width(now_label, weight=500, size=12.5) + 10, y + h - 18, now, size=12.5, fill=c["text2"], maxw=w - 60 - width(now_label, weight=500, size=12.5))
+    # the other three
+    for i, (n, label, what, status) in enumerate(t["others"]):
+        cx, cy, cw, ch = 520, 24 + i * 120, 436, 104
+        a.card(cx, cy, cw, ch)
+        a.text(cx + 20, cy + 34, n, "Outfit", 400, 22, tracking=-0.02)
+        a.text(cx + 20 + width(n, "Outfit", 400, 22, -0.02) + 12, cy + 34, label, weight=500, size=13, fill=c["text2"], maxw=cw - 60 - width(n, "Outfit", 400, 22, -0.02))
+        a.text(cx + 20, cy + 60, what, size=13.5, maxw=cw - 40)
+        a.text(cx + 20, cy + 84, status, size=12.5, fill=c["text2"], maxw=cw - 40)
+    # MoT supplies Mensura
+    yy = 24 + 52
+    a.raw(f'<path class="ln" d="M520 {yy} H{x + w + 2}"/>')
+    a.raw(f'<path class="ln" d="M{x + w + 7} {yy - 4} L{x + w + 2} {yy} L{x + w + 7} {yy + 4}"/>')
+    return a
+
+
+if __name__ == "__main__":
+    for lang in TEXT:
+        for theme in THEMES:
+            for name, make in (("hero", hero), ("research", research_map)):
+                path = os.path.join(OUT, f"{name}-{lang}-{theme}.svg")
+                open(path, "w", encoding="utf-8", newline="\n").write(make(lang, theme).svg())
+                print(f"{os.path.getsize(path) // 1024:>3} KB  {os.path.basename(path)}")
+    for o in OVERFLOW:
+        print("OVERFLOW", o)
