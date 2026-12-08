@@ -116,32 +116,32 @@ class Art:
 # ------------------------------------------------------------------ text
 TEXT = {
     "en": dict(
-        hero_lines=["I study how computational systems gather evidence", "and when it justifies the conclusion they draw."],
-        hero_rows=[("Research", "Comparative measurement and inference"), ("Engineering", "Research software and agent tooling"),
-                   ("Montréal", "PhD studies, Concordia University")],
-        hero_desc="Mohan Qiao. I study how computational systems gather evidence and when it justifies the conclusion they draw. Research: comparative measurement and inference. Engineering: research software and agent tooling. Montréal: PhD studies, Concordia University.",
-        mensura=("Mensura", "Certified rankings from noisy comparisons",
-                 ["What a comparison history already justifies, which", "comparisons to collect next, and what no amount", "of data can identify."],
-                 "rank sets: what the evidence can and cannot order", "Now", "Theory well advanced; a first paper is in preparation."),
-        others=[("MoT", "Measure of Tolerance", "Honest guarantees for simplifying a task", "Preprint prepared; supplies comparator methods to Mensura"),
-                ("Atlas", "Proximity evidence", "Interpretable structure in high-dimensional data", "Theory and software built; applied validation in preparation"),
-                ("Probatio", "Verified reasoning", "What organization adds to machine-checked proof", "Pipeline running; benefit not yet established")],
+        hero_lines=["I study what comparisons by fallible judges can establish,", "and how much evidence a stronger conclusion needs."],
+        hero_rows=[("Research", "Mensura: comparative measurement"), ("Engineering", "Research software and agent tooling"),
+                   ("Montréal", "Computer science PhD, Concordia and Mila")],
+        hero_desc="Mohan Qiao. I study what comparisons by fallible judges can establish, and how much evidence a stronger conclusion needs. Research: Mensura, comparative measurement. Engineering: research software and agent tooling. Montréal: computer science PhD, Concordia University and Mila.",
+        mensura=("Mensura", "Comparative measurement with fallible judges",
+                 ["When people or AI models judge which of two", "answers is better, what can their judgments", "establish, and at what cost?"],
+                 "rank sets: what the evidence can and cannot order", "Focus", "Evaluating AI models and the judges that grade them"),
+        others=[("Justify", "the evidence in hand", "What the comparisons collected so far support", "Firm orders, close calls, or an honest “unresolved”"),
+                ("Acquire", "the next comparisons", "Which pairs to compare next, and how often", "What a declared claim costs at a declared error level"),
+                ("Identify", "the limits", "What no amount of repetition can resolve", "Telling reliability apart from validity")],
         map_title="Current research",
-        map_desc="Four research lines. Mensura, featured: certified rankings from noisy comparisons; what a comparison history already justifies, which comparisons to collect next, and what no amount of data can identify; theory well advanced and a first paper in preparation. MoT, Measure of Tolerance: honest guarantees for simplifying a task; preprint prepared, and it supplies comparator methods to Mensura. Atlas, proximity evidence: interpretable structure in high-dimensional data; applied validation in preparation. Probatio, verified reasoning: what organization adds to machine-checked proof; pipeline running, benefit not yet established.",
+        map_desc="Mensura: comparative measurement with fallible judges. When people or AI models judge which of two answers is better, what can their judgments establish, and at what cost? Focus: evaluating AI models and the judges that grade them. Three questions. Justify: what the comparisons collected so far support, as firm orders, close calls or an honest unresolved. Acquire: which pairs to compare next, and what a declared claim costs at a declared error level. Identify: what no amount of repetition can resolve, telling reliability apart from validity.",
     ),
     "fr": dict(
-        hero_lines=["J’étudie comment les systèmes informatiques recueillent", "des données et quand elles justifient leurs conclusions."],
-        hero_rows=[("Recherche", "Mesure comparative et inférence"), ("Ingénierie", "Logiciels de recherche et outils d’agents"),
-                   ("Montréal", "Doctorat, Université Concordia")],
-        hero_desc="Mohan Qiao. J’étudie comment les systèmes informatiques recueillent des données et quand elles justifient leurs conclusions. Recherche : mesure comparative et inférence. Ingénierie : logiciels de recherche et outils d’agents. Montréal : doctorat, Université Concordia.",
-        mensura=("Mensura", "Classements certifiés à partir de comparaisons bruitées",
-                 ["Ce qu’un historique de comparaisons justifie déjà,", "quelles comparaisons recueillir ensuite et ce", "qu’aucune quantité de données ne peut identifier."],
-                 "ensembles de rangs : ce que les données peuvent ordonner ou non", "En cours", "Théorie avancée; premier article en préparation."),
-        others=[("MoT", "Mesure de tolérance", "Des garanties honnêtes pour simplifier une tâche", "Prépublication prête; méthodes de comparaison pour Mensura"),
-                ("Atlas", "Preuves de proximité", "Une structure interprétable en grande dimension", "Théorie et logiciel en place; validation appliquée en préparation"),
-                ("Probatio", "Raisonnement vérifié", "Ce que l’organisation apporte aux preuves vérifiées", "Chaîne expérimentale en marche; bénéfice pas encore établi")],
+        hero_lines=["J’étudie ce que peuvent établir les comparaisons de juges", "faillibles, et ce que coûte une conclusion plus forte."],
+        hero_rows=[("Recherche", "Mensura : mesure comparative"), ("Ingénierie", "Logiciels de recherche et outils d’agents"),
+                   ("Montréal", "Doctorat en informatique, Concordia et Mila")],
+        hero_desc="Mohan Qiao. J’étudie ce que peuvent établir les comparaisons de juges faillibles, et ce que coûte une conclusion plus forte. Recherche : Mensura, mesure comparative. Ingénierie : logiciels de recherche et outils d’agents. Montréal : doctorat en informatique, Université Concordia et Mila.",
+        mensura=("Mensura", "Mesure comparative avec des juges faillibles",
+                 ["Quand des personnes ou des modèles d’IA jugent", "laquelle de deux réponses est la meilleure, que", "peuvent établir ces jugements, et à quel coût?"],
+                 "ensembles de rangs : ce que les données peuvent ordonner ou non", "Axe", "Évaluer les modèles d’IA et les juges qui les notent"),
+        others=[("Justifier", "les données acquises", "Ce que les comparaisons recueillies établissent", "Ordres nets, quasi-égalités ou « non résolu » assumé"),
+                ("Acquérir", "les prochaines comparaisons", "Quelles paires comparer ensuite, et combien de fois", "Le coût d’une conclusion à un niveau d’erreur déclaré"),
+                ("Identifier", "les limites", "Ce qu’aucune répétition ne peut résoudre", "Distinguer la fiabilité de la validité")],
         map_title="Recherche en cours",
-        map_desc="Quatre axes de recherche. Mensura, en vedette : classements certifiés à partir de comparaisons bruitées; ce qu’un historique de comparaisons justifie déjà, quelles comparaisons recueillir ensuite et ce qu’aucune quantité de données ne peut identifier; théorie avancée et premier article en préparation. MoT, mesure de tolérance : des garanties honnêtes pour simplifier une tâche; prépublication prête et méthodes de comparaison pour Mensura. Atlas, preuves de proximité : une structure interprétable en grande dimension; validation appliquée en préparation. Probatio, raisonnement vérifié : ce que l’organisation apporte aux preuves vérifiées; chaîne expérimentale en marche, bénéfice pas encore établi.",
+        map_desc="Mensura : mesure comparative avec des juges faillibles. Quand des personnes ou des modèles d’IA jugent laquelle de deux réponses est la meilleure, que peuvent établir ces jugements, et à quel coût? Axe : évaluer les modèles d’IA et les juges qui les notent. Trois questions. Justifier : ce que les comparaisons recueillies établissent, en ordres nets, quasi-égalités ou « non résolu » assumé. Acquérir : quelles paires comparer ensuite, et le coût d’une conclusion à un niveau d’erreur déclaré. Identifier : ce qu’aucune répétition ne peut résoudre, en distinguant la fiabilité de la validité.",
     ),
 }
 
@@ -200,7 +200,7 @@ def research_map(lang, theme):
     a.raw(f'<line x1="{x + 22}" y1="{y + h - 44}" x2="{x + w - 22}" y2="{y + h - 44}" stroke="{c["border"]}"/>')
     a.text(x + 22, y + h - 18, now_label, weight=500, size=12.5)
     a.text(x + 22 + width(now_label, weight=500, size=12.5) + 10, y + h - 18, now, size=12.5, fill=c["text2"], maxw=w - 60 - width(now_label, weight=500, size=12.5))
-    # the other three
+    # Mensura's three questions
     for i, (n, label, what, status) in enumerate(t["others"]):
         cx, cy, cw, ch = 520, 24 + i * 120, 436, 104
         a.card(cx, cy, cw, ch)
@@ -208,10 +208,10 @@ def research_map(lang, theme):
         a.text(cx + 20 + width(n, "Outfit", 400, 22, -0.02) + 12, cy + 34, label, weight=500, size=13, fill=c["text2"], maxw=cw - 60 - width(n, "Outfit", 400, 22, -0.02))
         a.text(cx + 20, cy + 60, what, size=13.5, maxw=cw - 40)
         a.text(cx + 20, cy + 84, status, size=12.5, fill=c["text2"], maxw=cw - 40)
-    # MoT supplies Mensura
-    yy = 24 + 52
-    a.raw(f'<path class="ln" d="M520 {yy} H{x + w + 2}"/>')
-    a.raw(f'<path class="ln" d="M{x + w + 7} {yy - 4} L{x + w + 2} {yy} L{x + w + 7} {yy + 4}"/>')
+    # the three questions belong to Mensura
+    for i in range(len(t["others"])):
+        yy = 24 + i * 120 + 52
+        a.raw(f'<path class="ln" d="M{x + w + 2} {yy} H520"/>')
     return a
 
 
