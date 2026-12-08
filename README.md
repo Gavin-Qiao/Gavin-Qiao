@@ -43,6 +43,7 @@ moving quickly; papers and code will be linked here as they are released.
 - PhD student in Computer Science, Concordia University and Mila: accelerated pathway, coursework completed, GPA 4.30/4.30.
 - BSc, Mathematics & Computer Science, McGill University.
 - Volunteer IT Director, Society for Design and Process Science, since 2026.
+- Active mentor in computer vision and programming for [Express-O, FRC Team 3986](https://frc-events.firstinspires.org/team/3986) (FIRST Robotics Competition).
 - English and French fluent; Mandarin Chinese native.
 
 > *It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.*<br>

@@ -44,6 +44,7 @@ articles et le code seront liés ici à mesure qu'ils paraîtront.
 - Doctorant en informatique, Université Concordia et Mila : parcours accéléré, cours terminés, moyenne de 4,30/4,30.
 - B. Sc. en mathématiques et informatique, Université McGill.
 - Directeur TI bénévole, Society for Design and Process Science, depuis 2026.
+- Mentor actif en vision par ordinateur et en programmation pour [Express-O, équipe FRC 3986](https://frc-events.firstinspires.org/team/3986) (FIRST Robotics Competition).
 - Français et anglais courants; mandarin langue maternelle.
 
 > *Il est toujours, partout et pour quiconque, un tort de croire quoi que ce soit sur la base d'une preuve insuffisante.*<br>
